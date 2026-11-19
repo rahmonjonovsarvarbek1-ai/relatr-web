@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "title": "Relatr: Never forget the dates that matter",
+    "description": "Relatr helps you remember birthdays and important dates of the people you care about, and reminds you in time. Private by design."
+  },
+  "nav": {
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeLabel": "Relatr home",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "privacy": "Privacy",
+    "about": "About",
+    "support": "Support",
+    "faq": "FAQ"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "comingSoon": "Coming December 2026",
+    "downloadShort": "Download",
+    "appStoreAlt": "Download Relatr on the App Store",
+    "platformNote": "iOS first. Android later.",
+    "lastUpdated": "Last updated",
+    "translationNotice": "In case of any inconsistency, the English version prevails.",
+    "tableOfContents": "On this page",
+    "printHint": "You can print this page. Menus and extras are hidden when printing."
+  },
+  "hero": {
+    "title": "Never forget the dates that matter.",
+    "subtitle": "Relatr keeps the birthdays and important dates of the people you care about in one place. It reminds you in time, so you can show up for them.",
+    "secondary": "See how it works",
+    "screenAlt1": "Relatr home screen with upcoming birthdays",
+    "screenAlt2": "Relatr friend profile screen",
+    "screenAlt3": "Relatr stories screen"
+  },
+  "mockup": {
+    "alt": "Sample Relatr screen showing upcoming birthdays",
+    "heading": "Upcoming",
+    "today": "Today",
+    "todayName": "Leyla",
+    "todayNote": "Birthday today",
+    "upcoming": "Coming up",
+    "people": {
+      "a": { "name": "Amira", "note": "Birthday", "when": "In 2 days" },
+      "b": { "name": "Daniel", "note": "Birthday", "when": "Friday" },
+      "c": { "name": "Mei", "note": "Special day", "when": "Next week" }
+    }
+  },
+  "features": {
+    "title": "Everything you need to show up",
+    "subtitle": "Simple tools for remembering what matters to the people you love.",
+    "items": {
+      "friends": {
+        "title": "Contacts and Friends",
+        "description": "Each friend has a profile with their birthday, interests and the memories you share."
+      },
+      "reminders": {
+        "title": "Reminders",
+        "description": "Push notifications tell you in time, so a date never catches you by surprise."
+      },
+      "specialDays": {
+        "title": "Special days worldwide",
+        "description": "Every country and culture has dates that matter. Relatr helps you notice them."
+      },
+      "stories": {
+        "title": "Stories",
+        "description": "Share moments with the people close to you. Only accepted contacts can see them."
+      },
+      "sync": {
+        "title": "Optional sync",
+        "description": "Sync your contacts and calendar if you want to. It is off until you turn it on."
+      },
+      "privateAccount": {
+        "title": "Private account mode",
+        "description": "Keep your account private. Strangers see a public profile and nothing more."
+      },
+      "blocking": {
+        "title": "Blocked users",
+        "description": "Block anyone you do not want to hear from. You decide who is in your circle."
+      },
+      "security": {
+        "title": "Secure sign-in",
+        "description": "Sign in with a password or Google. Add two-factor authentication with an authenticator app."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "Three steps. Then Relatr does the remembering.",
+    "steps": {
+      "add": {
+        "title": "Add the people you care about",
+        "description": "Add friends and family, or sync your contacts if you choose to."
+      },
+      "save": {
+        "title": "Save what matters",
+        "description": "Keep their birthday, interests and shared memories in one profile."
+      },
+      "remind": {
+        "title": "Get reminded in time",
+        "description": "Relatr sends a push notification so you have time to call, write or plan something."
+      }
+    }
+  },
+  "privacyPromise": {
+    "title": "Your moments stay yours",
+    "subtitle": "Privacy is the heart of Relatr. It shapes every feature we build.",
+    "items": {
+      "close": {
+        "title": "Made for close people",
+        "description": "Stories are meant for the people closest to you, not for an audience."
+      },
+      "accepted": {
+        "title": "Accepted contacts only",
+        "description": "Only contacts you have accepted can see your stories."
+      },
+      "strangers": {
+        "title": "Strangers see very little",
+        "description": "People you have not accepted can see a public profile and nothing more."
+      },
+      "yours": {
+        "title": "Your identity is yours",
+        "description": "Your identity and personal moments belong to you."
+      },
+      "noAds": {
+        "title": "No ads. No tracking.",
+        "description": "We do not sell personal data, show ads or track you across other apps and sites."
+      },
+      "control": {
+        "title": "You stay in control",
+        "description": "Turn sync off at any time. Delete your account inside the app whenever you want."
+      }
+    },
+    "link": "Read the Privacy Policy"
+  },
+  "story": {
+    "title": "Our story",
+    "p1": "Relatr began in September 2026 at Xiamen University Malaysia. Two students wanted something simple: never miss the birthday of someone they care about.",
+    "p2": "Sardorbek Turdimurodov brought the first spark, an app to save the birthdays of close people. Sarvarbek Rakhmonjonov invited him to start the project and built the product.",
+    "p3": "Together they added special days from around the world, Contacts and Friends, and later Stories. Privacy stayed at the center of every choice.",
+    "link": "Read the full story"
+  },
+  "founders": {
+    "title": "The people behind Relatr",
+    "subtitle": "Two students from Xiamen University Malaysia.",
+    "founder": {
+      "role": "Founder",
+      "bio": "Built the whole product as a full-stack developer. Took the first idea further with world special days, Contacts and Friends, and later Stories."
+    },
+    "partner": {
+      "role": "Partner and CEO",
+      "bio": "Brought the first spark: an app to save the birthdays of close people."
+    }
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": {
+      "q1": {
+        "q": "What is Relatr?",
+        "a": "Relatr is a mobile app that helps you remember birthdays and important dates of the people you care about. It reminds you in time, so you can show up for them."
+      },
+      "q2": {
+        "q": "When can I download it?",
+        "a": "Relatr is planned for the App Store in December 2026. It is iOS first, and Android will follow later."
+      },
+      "q3": {
+        "q": "Who can see my stories?",
+        "a": "Only contacts you have accepted. Strangers can see a public profile and nothing more."
+      },
+      "q4": {
+        "q": "Do you sell my data or show ads?",
+        "a": "No. We do not sell personal data, and we do not use advertising or tracking."
+      },
+      "q5": {
+        "q": "Do I have to sync my contacts or calendar?",
+        "a": "No. Both are optional and off by default. You can turn them on or off at any time in Settings → Contact & Calendar Sync."
+      },
+      "q6": {
+        "q": "How is my account protected?",
+        "a": "You can sign in with a password or with Google, and add two-factor authentication with an authenticator app. You can also make your account private and block users."
+      },
+      "q7": {
+        "q": "How do I delete my account?",
+        "a": "Open Settings → Delete account inside the app. The Delete Account page on this site explains each step and what happens to your data."
+      },
+      "q8": {
+        "q": "Will every reminder always arrive?",
+        "a": "We do our best, but delivery depends on your phone, its settings and your network, so we cannot guarantee it. Keep notifications turned on for Relatr."
+      }
+    }
+  },
+  "cta": {
+    "title": "Be there for the dates that matter.",
+    "subtitle": "Relatr remembers, so you can focus on the people."
+  },
+  "footer": {
+    "tagline": "Never forget the dates that matter.",
+    "legal": "Legal and help",
+    "company": "Relatr",
+    "legalNav": "Legal and help links",
+    "companyNav": "Company links",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "support": "Support",
+    "deleteAccount": "Delete Account",
+    "copyright": "© {year} {owner}. All rights reserved."
+  },
+  "about": {
+    "metaTitle": "About Relatr",
+    "metaDescription": "How Relatr began at Xiamen University Malaysia, why we build it, and why privacy is at the heart of the app.",
+    "title": "About Relatr",
+    "intro": "Relatr helps people remember the dates that matter to the people they care about.",
+    "storyTitle": "How it began",
+    "story": {
+      "p1": "Relatr began in September 2026 at Xiamen University Malaysia. It was created by two students.",
+      "p2": "Sarvarbek Rakhmonjonov, the Founder, invited Sardorbek Turdimurodov, the Partner and CEO, to start a project together.",
+      "p3": "Sardorbek brought the first spark: an app to save the birthdays of close people. It was a small idea with a clear purpose.",
+      "p4": "Sarvarbek built the whole product as a full-stack developer. He expanded the idea with special days from around the world, Contacts and Friends, and later Stories."
+    },
+    "purposeTitle": "Why we build it",
+    "purpose": {
+      "p1": "A birthday is small, but remembering it means a lot. Most of us want to be there for the people we love. We just forget.",
+      "p2": "Relatr keeps those dates in one place and reminds you in time. Every country and culture has days that matter, so Relatr also brings special days from around the world."
+    },
+    "privacyTitle": "Privacy comes first",
+    "privacy": {
+      "p1": "Privacy is the heart of Relatr. Stories are shared only with close people, and only accepted contacts can see them. Strangers can see a public profile and nothing more.",
+      "p2": "Your identity and your personal moments belong to you. Contact and calendar sync are optional, you can make your account private, and you can delete your account inside the app."
+    },
+    "privacyLink": "Read the Privacy Policy"
+  },
+  "support": {
+    "metaTitle": "Support",
+    "metaDescription": "Get help with Relatr. Contact support, find quick fixes, report a user or content, or reach our privacy contact.",
+    "title": "Support",
+    "intro": "Need help with Relatr? Start here.",
+    "contactTitle": "Contact support",
+    "contactText": "Send us an email and tell us what is happening. Include your device model and iOS version if you can.",
+    "responseTitle": "Response time",
+    "responseText": "We usually reply within 2 business days. Complex questions can take longer.",
+    "troubleshootTitle": "Quick fixes",
+    "items": {
+      "t1": {
+        "q": "I am not getting reminders",
+        "a": "Check that notifications are allowed for Relatr in your iPhone Settings, and that your phone is not in a Focus mode that mutes them. Reminders are sent on a best-effort basis, so delivery can depend on your device and network."
+      },
+      "t2": {
+        "q": "I cannot sign in",
+        "a": "Use the same sign-in method you used to create the account, either password or Google. If you still cannot get in, email us from the address linked to your account."
+      },
+      "t3": {
+        "q": "I lost access to my authenticator app",
+        "a": "Email us from the address linked to your account. We will help you verify that the account is yours before we change any security setting."
+      },
+      "t4": {
+        "q": "Contact or calendar sync is not working",
+        "a": "Open Settings → Contact & Calendar Sync in Relatr and make sure sync is on. Then check that Relatr has permission to access your contacts or calendar in your iPhone Settings."
+      },
+      "t5": {
+        "q": "A friend cannot see my story",
+        "a": "Stories are visible only to accepted contacts. Check that your friend has accepted your contact request and that you have not blocked them."
+      }
+    },
+    "reportTitle": "Report a user or content",
+    "reportIntro": "If someone is harassing you, pretending to be someone else, or sharing content that should not be on Relatr, email us.",
+    "report": {
+      "i1": "Tell us the username of the person, or describe the content.",
+      "i2": "Say what happened and when, in a few sentences. Screenshots help.",
+      "i3": "You can also block the person in the app at any time."
+    },
+    "reportSubject": "Report a user or content",
+    "privacyTitle": "Privacy contact",
+    "privacyText": "For questions about your personal data, or to access, correct, export or delete it, write to our privacy contact.",
+    "deleteTitle": "Delete your account",
+    "deleteText": "You can delete your account inside the app. Our Delete Account page explains how.",
+    "deleteLink": "Go to Delete Account",
+    "privacyPolicyLink": "Read the Privacy Policy"
+  },
+  "deleteAccount": {
+    "metaTitle": "Delete your account",
+    "metaDescription": "How to delete your Relatr account inside the app, what gets deleted, what may be kept and for how long, and how to ask us by email.",
+    "title": "Delete your account",
+    "intro": "You can delete your Relatr account at any time, directly inside the app.",
+    "warning": "Deleting your account is permanent. We cannot restore it afterwards.",
+    "stepsTitle": "Delete your account in the app",
+    "steps": {
+      "s1": "Open Relatr and sign in.",
+      "s2": "Go to Settings → Delete account.",
+      "s3": "Read the information on the screen and confirm that you want to continue.",
+      "s4": "Complete any extra check the app asks for, such as your password or a two-factor code, and confirm."
+    },
+    "deletedTitle": "What gets deleted",
+    "deletedIntro": "When you delete your account, we delete:",
+    "deleted": {
+      "d1": "Your account and sign-in details.",
+      "d2": "Your profile, including your name, username and photo or emoji avatar.",
+      "d3": "The information you saved about friends, such as birthdays, interests, memories and notes.",
+      "d4": "Your stories.",
+      "d5": "Your push notification tokens and app settings.",
+      "d6": "Contact and calendar data you chose to sync, and your two-factor authentication setup."
+    },
+    "timing": "We remove your data from our active systems within 30 days of your request.",
+    "retainedTitle": "What may be kept, and for how long",
+    "retainedIntro": "Some data may stay for a limited time:",
+    "retained": {
+      "r1": "Encrypted backups, until they are overwritten. This takes up to 90 days.",
+      "r2": "Records we must keep to meet legal obligations or to handle legal claims, for as long as the law requires.",
+      "r3": "Limited security and abuse-prevention records, kept only as long as needed to keep Relatr safe."
+    },
+    "emailTitle": "Cannot open the app?",
+    "emailIntro": "If you cannot access the app, you can ask us to delete your account by email:",
+    "emailSteps": {
+      "e1": "Write to us from the email address linked to your Relatr account, with the subject line below.",
+      "e2": "We may ask you to confirm that the account is yours. We will then delete it and confirm by email."
+    },
+    "emailSubject": "Delete my Relatr account",
+    "moreInfo": "To learn how we handle your data, read our",
+    "privacyLink": "Privacy Policy."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "home": "Back to home"
+  }
+}

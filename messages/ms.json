@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "title": "Relatr: Jangan sekali-kali lupa tarikh yang penting",
+    "description": "Relatr membantu anda mengingati hari lahir dan tarikh penting insan tersayang, dan mengingatkan anda tepat pada masanya. Dibina dengan privasi sebagai asas."
+  },
+  "nav": {
+    "main": "Navigasi utama",
+    "mobile": "Navigasi mudah alih",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "homeLabel": "Laman utama Relatr",
+    "features": "Ciri",
+    "howItWorks": "Cara ia berfungsi",
+    "privacy": "Privasi",
+    "about": "Tentang kami",
+    "support": "Sokongan",
+    "faq": "Soalan lazim"
+  },
+  "common": {
+    "skipToContent": "Langkau ke kandungan",
+    "language": "Bahasa",
+    "comingSoon": "Hadir Disember 2026",
+    "downloadShort": "Muat turun",
+    "appStoreAlt": "Muat turun Relatr di App Store",
+    "platformNote": "iOS dahulu. Android menyusul.",
+    "lastUpdated": "Kemas kini terakhir",
+    "translationNotice": "Jika terdapat sebarang percanggahan, versi bahasa Inggeris akan diguna pakai.",
+    "tableOfContents": "Dalam halaman ini",
+    "printHint": "Anda boleh mencetak halaman ini. Menu dan bahagian tambahan disembunyikan semasa mencetak."
+  },
+  "hero": {
+    "title": "Jangan sekali-kali lupa tarikh yang penting.",
+    "subtitle": "Relatr menyimpan hari lahir dan tarikh penting insan tersayang di satu tempat. Ia mengingatkan anda tepat pada masanya, supaya anda dapat berada di sisi mereka.",
+    "secondary": "Lihat cara ia berfungsi",
+    "screenAlt1": "Skrin utama Relatr dengan hari lahir yang akan tiba",
+    "screenAlt2": "Skrin profil rakan dalam Relatr",
+    "screenAlt3": "Skrin cerita dalam Relatr"
+  },
+  "mockup": {
+    "alt": "Contoh skrin Relatr yang memaparkan hari lahir yang akan tiba",
+    "heading": "Akan datang",
+    "today": "Hari ini",
+    "todayName": "Leyla",
+    "todayNote": "Hari lahir hari ini",
+    "upcoming": "Tidak lama lagi",
+    "people": {
+      "a": { "name": "Amira", "note": "Hari lahir", "when": "Dalam 2 hari" },
+      "b": { "name": "Daniel", "note": "Hari lahir", "when": "Jumaat" },
+      "c": { "name": "Mei", "note": "Hari istimewa", "when": "Minggu depan" }
+    }
+  },
+  "features": {
+    "title": "Segala yang anda perlukan untuk hadir di sisi mereka",
+    "subtitle": "Alat yang mudah untuk mengingati perkara yang bermakna bagi insan yang anda sayangi.",
+    "items": {
+      "friends": {
+        "title": "Kenalan dan Rakan",
+        "description": "Setiap rakan mempunyai profil dengan hari lahir, minat dan kenangan yang anda kongsi bersama."
+      },
+      "reminders": {
+        "title": "Peringatan",
+        "description": "Pemberitahuan tolak memaklumkan anda tepat pada masanya, supaya tarikh penting tidak menyergap anda."
+      },
+      "specialDays": {
+        "title": "Hari istimewa dari seluruh dunia",
+        "description": "Setiap negara dan budaya mempunyai tarikh yang bermakna. Relatr membantu anda menyedarinya."
+      },
+      "stories": {
+        "title": "Cerita",
+        "description": "Kongsi detik bersama orang yang rapat dengan anda. Hanya kenalan yang diterima boleh melihatnya."
+      },
+      "sync": {
+        "title": "Segerak pilihan",
+        "description": "Segerakkan kenalan dan kalendar anda jika anda mahu. Ia kekal tidak aktif sehingga anda menghidupkannya."
+      },
+      "privateAccount": {
+        "title": "Mod akaun peribadi",
+        "description": "Pastikan akaun anda peribadi. Orang asing hanya melihat profil awam dan tiada yang lain."
+      },
+      "blocking": {
+        "title": "Pengguna disekat",
+        "description": "Sekat sesiapa yang anda tidak mahu dengar daripadanya. Anda yang menentukan siapa dalam kalangan anda."
+      },
+      "security": {
+        "title": "Log masuk selamat",
+        "description": "Log masuk dengan kata laluan atau Google. Tambah pengesahan dua faktor dengan apl pengesah."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "Cara ia berfungsi",
+    "subtitle": "Tiga langkah. Selepas itu, Relatr yang mengingati.",
+    "steps": {
+      "add": {
+        "title": "Tambah insan yang anda sayangi",
+        "description": "Tambah rakan dan keluarga, atau segerakkan kenalan anda jika anda memilih begitu."
+      },
+      "save": {
+        "title": "Simpan perkara yang bermakna",
+        "description": "Simpan hari lahir, minat dan kenangan bersama dalam satu profil."
+      },
+      "remind": {
+        "title": "Diingatkan tepat pada masanya",
+        "description": "Relatr menghantar pemberitahuan tolak supaya anda sempat menelefon, menulis atau merancang sesuatu."
+      }
+    }
+  },
+  "privacyPromise": {
+    "title": "Detik anda kekal milik anda",
+    "subtitle": "Privasi ialah teras Relatr. Ia membentuk setiap ciri yang kami bina.",
+    "items": {
+      "close": {
+        "title": "Dibuat untuk orang yang rapat",
+        "description": "Cerita ditujukan kepada insan yang paling rapat dengan anda, bukan untuk penonton ramai."
+      },
+      "accepted": {
+        "title": "Kenalan yang diterima sahaja",
+        "description": "Hanya kenalan yang telah anda terima boleh melihat cerita anda."
+      },
+      "strangers": {
+        "title": "Orang asing melihat sangat sedikit",
+        "description": "Orang yang belum anda terima hanya melihat profil awam dan tiada yang lain."
+      },
+      "yours": {
+        "title": "Identiti anda milik anda",
+        "description": "Identiti dan detik peribadi anda adalah milik anda."
+      },
+      "noAds": {
+        "title": "Tiada iklan. Tiada penjejakan.",
+        "description": "Kami tidak menjual data peribadi, tidak memaparkan iklan dan tidak menjejaki anda merentas apl dan laman web lain."
+      },
+      "control": {
+        "title": "Anda kekal mengawal",
+        "description": "Matikan segerak pada bila-bila masa. Padam akaun anda dalam apl bila-bila masa yang anda mahu."
+      }
+    },
+    "link": "Baca Dasar Privasi"
+  },
+  "story": {
+    "title": "Kisah kami",
+    "p1": "Relatr bermula pada September 2026 di Xiamen University Malaysia. Dua orang pelajar mahukan sesuatu yang mudah: tidak lagi terlepas hari lahir insan yang mereka sayangi.",
+    "p2": "Sardorbek Turdimurodov membawa percikan pertama, iaitu apl untuk menyimpan hari lahir orang yang rapat. Sarvarbek Rakhmonjonov mengajaknya memulakan projek ini dan membina produknya.",
+    "p3": "Bersama-sama, mereka menambah hari istimewa dari seluruh dunia, Kenalan dan Rakan, dan kemudian Cerita. Privasi kekal menjadi pusat setiap keputusan.",
+    "link": "Baca kisah penuh"
+  },
+  "founders": {
+    "title": "Insan di sebalik Relatr",
+    "subtitle": "Dua orang pelajar dari Xiamen University Malaysia.",
+    "founder": {
+      "role": "Pengasas",
+      "bio": "Membina keseluruhan produk sebagai pembangun full-stack. Mengembangkan idea pertama dengan hari istimewa dunia, Kenalan dan Rakan, dan kemudian Cerita."
+    },
+    "partner": {
+      "role": "Rakan kongsi dan Ketua Eksekutif",
+      "bio": "Membawa percikan pertama: apl untuk menyimpan hari lahir orang yang rapat."
+    }
+  },
+  "faq": {
+    "title": "Soalan dan jawapan",
+    "items": {
+      "q1": {
+        "q": "Apakah Relatr?",
+        "a": "Relatr ialah apl mudah alih yang membantu anda mengingati hari lahir dan tarikh penting insan tersayang. Ia mengingatkan anda tepat pada masanya, supaya anda dapat berada di sisi mereka."
+      },
+      "q2": {
+        "q": "Bilakah saya boleh memuat turunnya?",
+        "a": "Relatr dirancang untuk dilancarkan di App Store pada Disember 2026. Ia untuk iOS dahulu, dan Android akan menyusul kemudian."
+      },
+      "q3": {
+        "q": "Siapa boleh melihat cerita saya?",
+        "a": "Hanya kenalan yang telah anda terima. Orang asing hanya melihat profil awam dan tiada yang lain."
+      },
+      "q4": {
+        "q": "Adakah anda menjual data saya atau memaparkan iklan?",
+        "a": "Tidak. Kami tidak menjual data peribadi dan kami tidak menggunakan pengiklanan atau penjejakan."
+      },
+      "q5": {
+        "q": "Adakah saya perlu menyegerakkan kenalan atau kalendar?",
+        "a": "Tidak. Kedua-duanya adalah pilihan dan tidak aktif secara lalai. Anda boleh menghidupkan atau mematikannya pada bila-bila masa dalam Tetapan → Segerak Kenalan & Kalendar."
+      },
+      "q6": {
+        "q": "Bagaimanakah akaun saya dilindungi?",
+        "a": "Anda boleh log masuk dengan kata laluan atau Google, dan menambah pengesahan dua faktor dengan apl pengesah. Anda juga boleh menjadikan akaun anda peribadi dan menyekat pengguna."
+      },
+      "q7": {
+        "q": "Bagaimana saya memadam akaun saya?",
+        "a": "Buka Tetapan → Padam akaun dalam apl. Halaman Padam Akaun di laman ini menerangkan setiap langkah dan apa yang berlaku kepada data anda."
+      },
+      "q8": {
+        "q": "Adakah setiap peringatan pasti sampai?",
+        "a": "Kami berusaha sebaik mungkin, tetapi penghantaran bergantung pada telefon anda, tetapannya dan rangkaian anda, jadi kami tidak dapat menjaminnya. Pastikan pemberitahuan untuk Relatr kekal dihidupkan."
+      }
+    }
+  },
+  "cta": {
+    "title": "Hadir untuk tarikh yang penting.",
+    "subtitle": "Relatr yang mengingati, supaya anda boleh memberi perhatian kepada insan tersayang."
+  },
+  "footer": {
+    "tagline": "Jangan sekali-kali lupa tarikh yang penting.",
+    "legal": "Perundangan dan bantuan",
+    "company": "Relatr",
+    "legalNav": "Pautan perundangan dan bantuan",
+    "companyNav": "Pautan syarikat",
+    "privacyPolicy": "Dasar Privasi",
+    "terms": "Terma Perkhidmatan",
+    "support": "Sokongan",
+    "deleteAccount": "Padam Akaun",
+    "copyright": "© {year} {owner}. Hak cipta terpelihara."
+  },
+  "about": {
+    "metaTitle": "Tentang Relatr",
+    "metaDescription": "Bagaimana Relatr bermula di Xiamen University Malaysia, mengapa kami membinanya, dan mengapa privasi menjadi teras apl ini.",
+    "title": "Tentang Relatr",
+    "intro": "Relatr membantu orang ramai mengingati tarikh yang bermakna bagi insan yang mereka sayangi.",
+    "storyTitle": "Bagaimana ia bermula",
+    "story": {
+      "p1": "Relatr bermula pada September 2026 di Xiamen University Malaysia. Ia dicipta oleh dua orang pelajar.",
+      "p2": "Sarvarbek Rakhmonjonov, Pengasas, mengajak Sardorbek Turdimurodov, Rakan Kongsi dan Ketua Eksekutif, memulakan satu projek bersama.",
+      "p3": "Sardorbek membawa percikan pertama: apl untuk menyimpan hari lahir orang yang rapat. Ia idea yang kecil tetapi bertujuan jelas.",
+      "p4": "Sarvarbek membina keseluruhan produk sebagai pembangun full-stack. Beliau mengembangkan idea itu dengan hari istimewa dari seluruh dunia, Kenalan dan Rakan, dan kemudian Cerita."
+    },
+    "purposeTitle": "Mengapa kami membinanya",
+    "purpose": {
+      "p1": "Hari lahir ialah perkara kecil, tetapi mengingatinya membawa makna yang besar. Kebanyakan kita mahu hadir untuk insan yang kita sayangi. Kita cuma terlupa.",
+      "p2": "Relatr menyimpan tarikh-tarikh itu di satu tempat dan mengingatkan anda tepat pada masanya. Setiap negara dan budaya mempunyai hari yang bermakna, jadi Relatr turut membawa hari istimewa dari seluruh dunia."
+    },
+    "privacyTitle": "Privasi diutamakan",
+    "privacy": {
+      "p1": "Privasi ialah teras Relatr. Cerita hanya dikongsi dengan orang yang rapat, dan hanya kenalan yang diterima boleh melihatnya. Orang asing hanya melihat profil awam dan tiada yang lain.",
+      "p2": "Identiti dan detik peribadi anda adalah milik anda. Segerak kenalan dan kalendar adalah pilihan, anda boleh menjadikan akaun anda peribadi, dan anda boleh memadam akaun dalam apl."
+    },
+    "privacyLink": "Baca Dasar Privasi"
+  },
+  "support": {
+    "metaTitle": "Sokongan",
+    "metaDescription": "Dapatkan bantuan untuk Relatr. Hubungi sokongan, cari penyelesaian pantas, laporkan pengguna atau kandungan, atau hubungi pegawai privasi kami.",
+    "title": "Sokongan",
+    "intro": "Perlukan bantuan dengan Relatr? Mulakan di sini.",
+    "contactTitle": "Hubungi sokongan",
+    "contactText": "Hantar e-mel kepada kami dan ceritakan apa yang berlaku. Sertakan model peranti dan versi iOS anda jika boleh.",
+    "responseTitle": "Masa maklum balas",
+    "responseText": "Kami biasanya membalas dalam masa 2 hari bekerja. Soalan yang rumit mungkin mengambil masa lebih lama.",
+    "troubleshootTitle": "Penyelesaian pantas",
+    "items": {
+      "t1": {
+        "q": "Saya tidak menerima peringatan",
+        "a": "Semak bahawa pemberitahuan dibenarkan untuk Relatr dalam Tetapan iPhone anda, dan bahawa telefon anda tidak berada dalam mod Fokus yang menyenyapkannya. Peringatan dihantar atas usaha terbaik, jadi penghantaran boleh bergantung pada peranti dan rangkaian anda."
+      },
+      "t2": {
+        "q": "Saya tidak dapat log masuk",
+        "a": "Gunakan kaedah log masuk yang sama seperti ketika anda mencipta akaun, sama ada kata laluan atau Google. Jika anda masih tidak dapat masuk, hantar e-mel kepada kami daripada alamat yang dipautkan pada akaun anda."
+      },
+      "t3": {
+        "q": "Saya hilang akses kepada apl pengesah",
+        "a": "Hantar e-mel kepada kami daripada alamat yang dipautkan pada akaun anda. Kami akan membantu anda mengesahkan bahawa akaun itu milik anda sebelum kami mengubah sebarang tetapan keselamatan."
+      },
+      "t4": {
+        "q": "Segerak kenalan atau kalendar tidak berfungsi",
+        "a": "Buka Tetapan → Segerak Kenalan & Kalendar dalam Relatr dan pastikan segerak dihidupkan. Kemudian semak bahawa Relatr mempunyai kebenaran untuk mengakses kenalan atau kalendar anda dalam Tetapan iPhone."
+      },
+      "t5": {
+        "q": "Rakan saya tidak dapat melihat cerita saya",
+        "a": "Cerita hanya boleh dilihat oleh kenalan yang diterima. Semak bahawa rakan anda telah menerima permintaan kenalan anda dan anda belum menyekatnya."
+      }
+    },
+    "reportTitle": "Laporkan pengguna atau kandungan",
+    "reportIntro": "Jika seseorang mengganggu anda, menyamar sebagai orang lain, atau berkongsi kandungan yang tidak sepatutnya ada di Relatr, hantar e-mel kepada kami.",
+    "report": {
+      "i1": "Beritahu kami nama pengguna orang itu, atau terangkan kandungan tersebut.",
+      "i2": "Nyatakan apa yang berlaku dan bila, dalam beberapa ayat. Tangkapan skrin sangat membantu.",
+      "i3": "Anda juga boleh menyekat orang itu dalam apl pada bila-bila masa."
+    },
+    "reportSubject": "Laporan pengguna atau kandungan",
+    "privacyTitle": "Hubungan privasi",
+    "privacyText": "Untuk soalan tentang data peribadi anda, atau untuk mengakses, membetulkan, mengeksport atau memadamnya, tulis kepada hubungan privasi kami.",
+    "deleteTitle": "Padam akaun anda",
+    "deleteText": "Anda boleh memadam akaun anda dalam apl. Halaman Padam Akaun kami menerangkan caranya.",
+    "deleteLink": "Pergi ke Padam Akaun",
+    "privacyPolicyLink": "Baca Dasar Privasi"
+  },
+  "deleteAccount": {
+    "metaTitle": "Padam akaun anda",
+    "metaDescription": "Cara memadam akaun Relatr anda dalam apl, apa yang dipadam, apa yang mungkin disimpan dan untuk berapa lama, serta cara membuat permintaan melalui e-mel.",
+    "title": "Padam akaun anda",
+    "intro": "Anda boleh memadam akaun Relatr anda pada bila-bila masa, terus dalam apl.",
+    "warning": "Memadam akaun anda adalah kekal. Kami tidak dapat memulihkannya selepas itu.",
+    "stepsTitle": "Padam akaun anda dalam apl",
+    "steps": {
+      "s1": "Buka Relatr dan log masuk.",
+      "s2": "Pergi ke Tetapan → Padam akaun.",
+      "s3": "Baca maklumat pada skrin dan sahkan bahawa anda mahu meneruskan.",
+      "s4": "Lengkapkan semakan tambahan yang diminta apl, seperti kata laluan atau kod dua faktor, dan sahkan."
+    },
+    "deletedTitle": "Apa yang dipadam",
+    "deletedIntro": "Apabila anda memadam akaun anda, kami memadam:",
+    "deleted": {
+      "d1": "Akaun dan butiran log masuk anda.",
+      "d2": "Profil anda, termasuk nama, nama pengguna dan foto atau avatar emoji anda.",
+      "d3": "Maklumat yang anda simpan tentang rakan, seperti hari lahir, minat, kenangan dan nota.",
+      "d4": "Cerita anda.",
+      "d5": "Token pemberitahuan tolak dan tetapan apl anda.",
+      "d6": "Data kenalan dan kalendar yang anda pilih untuk disegerakkan, dan tetapan pengesahan dua faktor anda."
+    },
+    "timing": "Kami mengeluarkan data anda daripada sistem aktif kami dalam masa 30 hari selepas permintaan anda.",
+    "retainedTitle": "Apa yang mungkin disimpan, dan untuk berapa lama",
+    "retainedIntro": "Sebahagian data mungkin kekal untuk tempoh yang terhad:",
+    "retained": {
+      "r1": "Sandaran yang disulitkan, sehingga ia ditimpa. Ini mengambil masa sehingga 90 hari.",
+      "r2": "Rekod yang mesti kami simpan untuk memenuhi kewajipan undang-undang atau mengendalikan tuntutan undang-undang, selama mana yang dikehendaki oleh undang-undang.",
+      "r3": "Rekod keselamatan dan pencegahan penyalahgunaan yang terhad, disimpan hanya selama diperlukan untuk memastikan Relatr selamat."
+    },
+    "emailTitle": "Tidak dapat membuka apl?",
+    "emailIntro": "Jika anda tidak dapat mengakses apl, anda boleh meminta kami memadam akaun anda melalui e-mel:",
+    "emailSteps": {
+      "e1": "Tulis kepada kami daripada alamat e-mel yang dipautkan pada akaun Relatr anda, dengan tajuk subjek di bawah.",
+      "e2": "Kami mungkin meminta anda mengesahkan bahawa akaun itu milik anda. Kami kemudian akan memadamnya dan mengesahkan melalui e-mel."
+    },
+    "emailSubject": "Padam akaun Relatr saya",
+    "moreInfo": "Untuk mengetahui cara kami mengendalikan data anda, baca",
+    "privacyLink": "Dasar Privasi kami."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemui",
+    "text": "Halaman yang anda cari tidak wujud atau telah dialihkan.",
+    "home": "Kembali ke laman utama"
+  }
+}

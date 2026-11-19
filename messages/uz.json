@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "title": "Relatr: Muhim sanalarni hech qachon unutmang",
+    "description": "Relatr sevimli insonlaringizning tug‘ilgan kunlari va muhim sanalarini eslab qolishga yordam beradi va vaqtida eslatadi. Maxfiylik asosida yaratilgan."
+  },
+  "nav": {
+    "main": "Asosiy navigatsiya",
+    "mobile": "Mobil navigatsiya",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "homeLabel": "Relatr bosh sahifasi",
+    "features": "Imkoniyatlar",
+    "howItWorks": "Qanday ishlaydi",
+    "privacy": "Maxfiylik",
+    "about": "Biz haqimizda",
+    "support": "Yordam",
+    "faq": "Savollar"
+  },
+  "common": {
+    "skipToContent": "Asosiy qismga o‘tish",
+    "language": "Til",
+    "comingSoon": "2026-yil dekabrda chiqadi",
+    "downloadShort": "Yuklab olish",
+    "appStoreAlt": "Relatr ilovasini App Store’dan yuklab oling",
+    "platformNote": "Avval iOS uchun. Android keyinroq.",
+    "lastUpdated": "Oxirgi yangilanish",
+    "translationNotice": "Ziddiyat yuzaga kelsa, inglizcha variant ustun hisoblanadi.",
+    "tableOfContents": "Ushbu sahifada",
+    "printHint": "Bu sahifani chop etishingiz mumkin. Chop etishda menyular va qo‘shimcha qismlar yashiriladi."
+  },
+  "hero": {
+    "title": "Muhim sanalarni hech qachon unutmang.",
+    "subtitle": "Relatr aziz insonlaringizning tug‘ilgan kunlari va muhim sanalarini bir joyda saqlaydi. Vaqtida eslatadi, shunda siz ular uchun yonida bo‘la olasiz.",
+    "secondary": "Qanday ishlashini ko‘ring",
+    "screenAlt1": "Relatr bosh ekrani, yaqinlashayotgan tug‘ilgan kunlar bilan",
+    "screenAlt2": "Relatr do‘st profili ekrani",
+    "screenAlt3": "Relatr hikoyalar ekrani"
+  },
+  "mockup": {
+    "alt": "Yaqinlashayotgan tug‘ilgan kunlar ko‘rsatilgan Relatr ekranining namunasi",
+    "heading": "Yaqinda",
+    "today": "Bugun",
+    "todayName": "Leyla",
+    "todayNote": "Bugun tug‘ilgan kuni",
+    "upcoming": "Yaqinlashmoqda",
+    "people": {
+      "a": { "name": "Amira", "note": "Tug‘ilgan kun", "when": "2 kundan keyin" },
+      "b": { "name": "Daniel", "note": "Tug‘ilgan kun", "when": "Juma" },
+      "c": { "name": "Mei", "note": "Maxsus kun", "when": "Kelasi hafta" }
+    }
+  },
+  "features": {
+    "title": "Yonida bo‘lish uchun kerak hamma narsa",
+    "subtitle": "Aziz insonlaringiz uchun muhim narsalarni eslab qolishning oddiy vositalari.",
+    "items": {
+      "friends": {
+        "title": "Kontaktlar va do‘stlar",
+        "description": "Har bir do‘stning profilida tug‘ilgan kuni, qiziqishlari va birgalikdagi xotiralar saqlanadi."
+      },
+      "reminders": {
+        "title": "Eslatmalar",
+        "description": "Push-bildirishnomalar vaqtida xabar beradi, shunda sana sizni kutilmaganda qoldirmaydi."
+      },
+      "specialDays": {
+        "title": "Dunyo bo‘ylab maxsus kunlar",
+        "description": "Har bir davlat va madaniyatning o‘z muhim sanalari bor. Relatr ularni sezishga yordam beradi."
+      },
+      "stories": {
+        "title": "Hikoyalar",
+        "description": "Lahzalarni yaqinlaringiz bilan ulashing. Ularni faqat qabul qilingan kontaktlar ko‘ra oladi."
+      },
+      "sync": {
+        "title": "Ixtiyoriy sinxronlash",
+        "description": "Xohlasangiz, kontaktlar va kalendaringizni sinxronlang. Siz yoqmaguncha u o‘chiq turadi."
+      },
+      "privateAccount": {
+        "title": "Yopiq akkaunt rejimi",
+        "description": "Akkauntingizni yopiq saqlang. Notanishlar faqat ochiq profilni ko‘radi, boshqa hech narsani emas."
+      },
+      "blocking": {
+        "title": "Bloklangan foydalanuvchilar",
+        "description": "Bog‘lanishini istamagan har bir kishini bloklang. Doirangizda kim bo‘lishini o‘zingiz hal qilasiz."
+      },
+      "security": {
+        "title": "Xavfsiz kirish",
+        "description": "Parol yoki Google orqali kiring. Autentifikator ilovasi bilan ikki bosqichli tekshiruvni qo‘shing."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "Qanday ishlaydi",
+    "subtitle": "Uch qadam. Qolganini Relatr eslab qoladi.",
+    "steps": {
+      "add": {
+        "title": "Aziz insonlaringizni qo‘shing",
+        "description": "Do‘st va oila a’zolarini qo‘shing yoki xohlasangiz, kontaktlaringizni sinxronlang."
+      },
+      "save": {
+        "title": "Muhim narsalarni saqlang",
+        "description": "Tug‘ilgan kuni, qiziqishlari va birgalikdagi xotiralarni bitta profilda saqlang."
+      },
+      "remind": {
+        "title": "Vaqtida eslatma oling",
+        "description": "Relatr push-bildirishnoma yuboradi, shunda qo‘ng‘iroq qilish, yozish yoki biror narsa rejalashtirishga vaqtingiz bo‘ladi."
+      }
+    }
+  },
+  "privacyPromise": {
+    "title": "Sizning lahzalaringiz o‘zingizniki",
+    "subtitle": "Maxfiylik Relatrning yuragi. U biz yaratadigan har bir imkoniyatni belgilaydi.",
+    "items": {
+      "close": {
+        "title": "Yaqin insonlar uchun",
+        "description": "Hikoyalar tomoshabinlar uchun emas, eng yaqin insonlaringiz uchun mo‘ljallangan."
+      },
+      "accepted": {
+        "title": "Faqat qabul qilingan kontaktlar",
+        "description": "Hikoyalaringizni faqat siz qabul qilgan kontaktlar ko‘ra oladi."
+      },
+      "strangers": {
+        "title": "Notanishlar juda kam narsa ko‘radi",
+        "description": "Siz qabul qilmagan kishilar faqat ochiq profilni ko‘radi, boshqa hech narsani emas."
+      },
+      "yours": {
+        "title": "Shaxsingiz o‘zingizniki",
+        "description": "Shaxsingiz va shaxsiy lahzalaringiz sizga tegishli."
+      },
+      "noAds": {
+        "title": "Reklama yo‘q. Kuzatuv yo‘q.",
+        "description": "Biz shaxsiy ma’lumotlarni sotmaymiz, reklama ko‘rsatmaymiz va sizni boshqa ilova hamda saytlarda kuzatmaymiz."
+      },
+      "control": {
+        "title": "Nazorat sizda",
+        "description": "Sinxronlashni istalgan vaqt o‘chiring. Akkauntingizni xohlagan paytda ilovaning o‘zida o‘chirib tashlang."
+      }
+    },
+    "link": "Maxfiylik siyosatini o‘qing"
+  },
+  "story": {
+    "title": "Bizning hikoyamiz",
+    "p1": "Relatr 2026-yil sentyabr oyida Malayziyadagi Syamen universitetida boshlandi. Ikki talaba oddiy narsani istadi: aziz insonining tug‘ilgan kunini hech qachon unutmaslik.",
+    "p2": "Sardorbek Turdimurodov birinchi uchqunni olib keldi: yaqin insonlarning tug‘ilgan kunlarini saqlaydigan ilova. Sarvarbek Rakhmonjonov uni loyiha boshlashga taklif qildi va mahsulotni yaratdi.",
+    "p3": "Birgalikda ular dunyo bo‘ylab maxsus kunlarni, Kontaktlar va do‘stlarni, keyinroq esa Hikoyalarni qo‘shdi. Maxfiylik har bir qarorning markazida qoldi.",
+    "link": "To‘liq hikoyani o‘qing"
+  },
+  "founders": {
+    "title": "Relatr ortidagi insonlar",
+    "subtitle": "Malayziyadagi Syamen universitetining ikki talabasi.",
+    "founder": {
+      "role": "Asoschi",
+      "bio": "Butun mahsulotni full-stack dasturchi sifatida yaratdi. Dastlabki g‘oyani dunyo bo‘ylab maxsus kunlar, Kontaktlar va do‘stlar hamda keyinroq Hikoyalar bilan rivojlantirdi."
+    },
+    "partner": {
+      "role": "Hamkor va bosh direktor",
+      "bio": "Birinchi uchqunni olib keldi: yaqin insonlarning tug‘ilgan kunlarini saqlaydigan ilova."
+    }
+  },
+  "faq": {
+    "title": "Savol va javoblar",
+    "items": {
+      "q1": {
+        "q": "Relatr nima?",
+        "a": "Relatr aziz insonlaringizning tug‘ilgan kunlari va muhim sanalarini eslab qolishga yordam beradigan mobil ilova. U vaqtida eslatadi, shunda siz ular uchun yonida bo‘la olasiz."
+      },
+      "q2": {
+        "q": "Uni qachon yuklab olsa bo‘ladi?",
+        "a": "Relatr 2026-yil dekabr oyida App Store’da chiqishi rejalashtirilgan. Avval iOS uchun, Android keyinroq."
+      },
+      "q3": {
+        "q": "Hikoyalarimni kim ko‘ra oladi?",
+        "a": "Faqat siz qabul qilgan kontaktlar. Notanishlar faqat ochiq profilni ko‘radi, boshqa hech narsani emas."
+      },
+      "q4": {
+        "q": "Ma’lumotlarimni sotasizlarmi yoki reklama ko‘rsatasizlarmi?",
+        "a": "Yo‘q. Biz shaxsiy ma’lumotlarni sotmaymiz, reklama yoki kuzatuv vositalaridan foydalanmaymiz."
+      },
+      "q5": {
+        "q": "Kontaktlar yoki kalendarni sinxronlash majburiymi?",
+        "a": "Yo‘q. Ikkalasi ham ixtiyoriy va odatda o‘chiq. Ularni istalgan vaqt Sozlamalar → Kontakt va kalendar sinxronizatsiyasi bo‘limida yoqish yoki o‘chirish mumkin."
+      },
+      "q6": {
+        "q": "Akkauntim qanday himoyalanadi?",
+        "a": "Parol yoki Google orqali kirishingiz va autentifikator ilovasi bilan ikki bosqichli tekshiruvni qo‘shishingiz mumkin. Shuningdek, akkauntingizni yopiq qilib, foydalanuvchilarni bloklashingiz mumkin."
+      },
+      "q7": {
+        "q": "Akkauntimni qanday o‘chiraman?",
+        "a": "Ilova ichida Sozlamalar → Akkauntni o‘chirish bo‘limini oching. Ushbu saytdagi “Akkauntni o‘chirish” sahifasi har bir qadamni va ma’lumotlaringiz bilan nima bo‘lishini tushuntiradi."
+      },
+      "q8": {
+        "q": "Har bir eslatma doim yetib keladimi?",
+        "a": "Biz qo‘limizdan kelganini qilamiz, lekin yetkazilish telefoningizga, uning sozlamalariga va tarmoqqa bog‘liq, shuning uchun kafolat bera olmaymiz. Relatr uchun bildirishnomalarni yoqilgan holda saqlang."
+      }
+    }
+  },
+  "cta": {
+    "title": "Muhim sanalarda yoningizda bo‘ling.",
+    "subtitle": "Relatr eslab qoladi, siz esa insonlarga e’tibor bering."
+  },
+  "footer": {
+    "tagline": "Muhim sanalarni hech qachon unutmang.",
+    "legal": "Huquqiy ma’lumotlar va yordam",
+    "company": "Relatr",
+    "legalNav": "Huquqiy ma’lumotlar va yordam havolalari",
+    "companyNav": "Kompaniya havolalari",
+    "privacyPolicy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "support": "Yordam",
+    "deleteAccount": "Akkauntni o‘chirish",
+    "copyright": "© {year} {owner}. Barcha huquqlar himoyalangan."
+  },
+  "about": {
+    "metaTitle": "Relatr haqida",
+    "metaDescription": "Relatr Malayziyadagi Syamen universitetida qanday boshlangani, nima uchun uni yaratayotganimiz va maxfiylik nega ilovaning yuragi ekani haqida.",
+    "title": "Relatr haqida",
+    "intro": "Relatr odamlarga aziz insonlari uchun muhim sanalarni eslab qolishga yordam beradi.",
+    "storyTitle": "Bu qanday boshlandi",
+    "story": {
+      "p1": "Relatr 2026-yil sentyabr oyida Malayziyadagi Syamen universitetida boshlandi. Uni ikki talaba yaratgan.",
+      "p2": "Asoschi Sarvarbek Rakhmonjonov hamkor va bosh direktor Sardorbek Turdimurodovni birgalikda loyiha boshlashga taklif qildi.",
+      "p3": "Sardorbek birinchi uchqunni olib keldi: yaqin insonlarning tug‘ilgan kunlarini saqlaydigan ilova. Bu kichik, lekin aniq maqsadli g‘oya edi.",
+      "p4": "Sarvarbek butun mahsulotni full-stack dasturchi sifatida yaratdi. U g‘oyani dunyo bo‘ylab maxsus kunlar, Kontaktlar va do‘stlar, keyinroq esa Hikoyalar bilan kengaytirdi."
+    },
+    "purposeTitle": "Nega biz buni yaratamiz",
+    "purpose": {
+      "p1": "Tug‘ilgan kun kichik narsa, lekin uni eslab qolish ko‘p narsani anglatadi. Ko‘pchiligimiz sevganlarimizning yonida bo‘lishni istaymiz. Shunchaki unutib qo‘yamiz.",
+      "p2": "Relatr bu sanalarni bir joyda saqlaydi va vaqtida eslatadi. Har bir davlat va madaniyatning o‘z muhim kunlari bor, shuning uchun Relatr dunyo bo‘ylab maxsus kunlarni ham taqdim etadi."
+    },
+    "privacyTitle": "Maxfiylik birinchi o‘rinda",
+    "privacy": {
+      "p1": "Maxfiylik Relatrning yuragi. Hikoyalar faqat yaqin insonlar bilan ulashiladi va ularni faqat qabul qilingan kontaktlar ko‘ra oladi. Notanishlar faqat ochiq profilni ko‘radi, boshqa hech narsani emas.",
+      "p2": "Shaxsingiz va shaxsiy lahzalaringiz sizga tegishli. Kontaktlar va kalendarni sinxronlash ixtiyoriy, akkauntingizni yopiq qilishingiz va uni ilova ichida o‘chirishingiz mumkin."
+    },
+    "privacyLink": "Maxfiylik siyosatini o‘qing"
+  },
+  "support": {
+    "metaTitle": "Yordam",
+    "metaDescription": "Relatr bo‘yicha yordam oling. Yordam xizmatiga murojaat qiling, tezkor yechimlarni toping, foydalanuvchi yoki kontent haqida xabar bering yoki maxfiylik bo‘yicha aloqa manziliga yozing.",
+    "title": "Yordam",
+    "intro": "Relatr bo‘yicha yordam kerakmi? Shu yerdan boshlang.",
+    "contactTitle": "Yordam xizmatiga murojaat",
+    "contactText": "Bizga xat yozing va nima bo‘layotganini aytib bering. Iloji bo‘lsa, qurilma modeli va iOS versiyasini ko‘rsating.",
+    "responseTitle": "Javob berish muddati",
+    "responseText": "Odatda 2 ish kuni ichida javob beramiz. Murakkab savollar uzoqroq vaqt olishi mumkin.",
+    "troubleshootTitle": "Tezkor yechimlar",
+    "items": {
+      "t1": {
+        "q": "Eslatmalar kelmayapti",
+        "a": "iPhone sozlamalarida Relatr uchun bildirishnomalar yoqilganini va telefoningiz ularni o‘chiradigan Focus rejimida emasligini tekshiring. Eslatmalar imkon qadar yuboriladi, shuning uchun yetkazilish qurilma va tarmoqqa bog‘liq bo‘lishi mumkin."
+      },
+      "t2": {
+        "q": "Akkauntga kira olmayapman",
+        "a": "Akkaunt yaratishda ishlatgan kirish usulidan, ya’ni parol yoki Google’dan foydalaning. Baribir kira olmasangiz, akkauntingizga bog‘langan manzildan bizga yozing."
+      },
+      "t3": {
+        "q": "Autentifikator ilovasiga kirishni yo‘qotdim",
+        "a": "Akkauntingizga bog‘langan manzildan bizga yozing. Xavfsizlik sozlamalarini o‘zgartirishdan oldin akkaunt sizniki ekanini tasdiqlashga yordam beramiz."
+      },
+      "t4": {
+        "q": "Kontaktlar yoki kalendar sinxronlanmayapti",
+        "a": "Relatrda Sozlamalar → Kontakt va kalendar sinxronizatsiyasi bo‘limini oching va sinxronlash yoqilganini tekshiring. Keyin iPhone sozlamalarida Relatr kontaktlar yoki kalendarga kirish ruxsatiga ega ekanini tekshiring."
+      },
+      "t5": {
+        "q": "Do‘stim hikoyamni ko‘rolmayapti",
+        "a": "Hikoyalar faqat qabul qilingan kontaktlarga ko‘rinadi. Do‘stingiz kontakt so‘rovingizni qabul qilganini va uni bloklamaganingizni tekshiring."
+      }
+    },
+    "reportTitle": "Foydalanuvchi yoki kontent haqida xabar berish",
+    "reportIntro": "Agar kimdir sizni bezovta qilsa, o‘zini boshqa odam sifatida ko‘rsatsa yoki Relatrda bo‘lmasligi kerak bo‘lgan kontent ulashsa, bizga yozing.",
+    "report": {
+      "i1": "Bizga odamning foydalanuvchi nomini ayting yoki kontentni tasvirlab bering.",
+      "i2": "Nima va qachon bo‘lganini bir necha jumlada yozing. Skrinshotlar yordam beradi.",
+      "i3": "Shuningdek, istalgan vaqt ilovada o‘sha odamni bloklashingiz mumkin."
+    },
+    "reportSubject": "Foydalanuvchi yoki kontent haqida xabar",
+    "privacyTitle": "Maxfiylik bo‘yicha aloqa",
+    "privacyText": "Shaxsiy ma’lumotlaringiz bo‘yicha savollar uchun yoki ularga kirish, tuzatish, ko‘chirib olish yoki o‘chirish uchun maxfiylik bo‘yicha aloqa manzilimizga yozing.",
+    "deleteTitle": "Akkauntingizni o‘chirish",
+    "deleteText": "Akkauntingizni ilovaning o‘zida o‘chirishingiz mumkin. “Akkauntni o‘chirish” sahifamiz buni tushuntiradi.",
+    "deleteLink": "Akkauntni o‘chirish sahifasiga o‘tish",
+    "privacyPolicyLink": "Maxfiylik siyosatini o‘qing"
+  },
+  "deleteAccount": {
+    "metaTitle": "Akkauntingizni o‘chirish",
+    "metaDescription": "Relatr akkauntini ilova ichida qanday o‘chirish, nimalar o‘chirilishi, nimalar saqlanishi mumkinligi va qancha muddatga, hamda bizga elektron pochta orqali qanday so‘rov yuborish haqida.",
+    "title": "Akkauntingizni o‘chirish",
+    "intro": "Relatr akkauntingizni istalgan vaqt to‘g‘ridan-to‘g‘ri ilovaning o‘zida o‘chirishingiz mumkin.",
+    "warning": "Akkauntni o‘chirish qaytarib bo‘lmaydi. Keyinchalik uni tiklay olmaymiz.",
+    "stepsTitle": "Akkauntni ilovada o‘chirish",
+    "steps": {
+      "s1": "Relatrni oching va akkauntingizga kiring.",
+      "s2": "Sozlamalar → Akkauntni o‘chirish bo‘limiga o‘ting.",
+      "s3": "Ekrandagi ma’lumotni o‘qing va davom etishni xohlayotganingizni tasdiqlang.",
+      "s4": "Ilova so‘rasa, qo‘shimcha tekshiruvdan, masalan, paroldan yoki ikki bosqichli koddan o‘ting va tasdiqlang."
+    },
+    "deletedTitle": "Nimalar o‘chiriladi",
+    "deletedIntro": "Akkauntingizni o‘chirganingizda biz quyidagilarni o‘chiramiz:",
+    "deleted": {
+      "d1": "Akkauntingiz va kirish ma’lumotlari.",
+      "d2": "Profilingiz, jumladan ismingiz, foydalanuvchi nomingiz va rasmingiz yoki emoji avataringiz.",
+      "d3": "Do‘stlar haqida saqlagan ma’lumotlaringiz: tug‘ilgan kunlar, qiziqishlar, xotiralar va eslatmalar.",
+      "d4": "Hikoyalaringiz.",
+      "d5": "Push-bildirishnoma tokenlaringiz va ilova sozlamalaringiz.",
+      "d6": "Sinxronlashni tanlagan bo‘lsangiz, kontakt va kalendar ma’lumotlaringiz hamda ikki bosqichli autentifikatsiya sozlamalaringiz."
+    },
+    "timing": "Ma’lumotlaringizni so‘rovingizdan keyin 30 kun ichida faol tizimlarimizdan o‘chiramiz.",
+    "retainedTitle": "Nimalar saqlanishi mumkin va qancha muddatga",
+    "retainedIntro": "Ba’zi ma’lumotlar cheklangan vaqt saqlanib qolishi mumkin:",
+    "retained": {
+      "r1": "Shifrlangan zaxira nusxalar, ular ustiga yozilmaguncha. Bu 90 kungacha vaqt oladi.",
+      "r2": "Qonuniy majburiyatlarni bajarish yoki huquqiy da’volarni ko‘rib chiqish uchun saqlashimiz shart bo‘lgan yozuvlar, qonun talab qilgan muddat davomida.",
+      "r3": "Relatrni xavfsiz saqlash uchun zarur bo‘lgan muddatgacha saqlanadigan cheklangan xavfsizlik va suiiste’molning oldini olish yozuvlari."
+    },
+    "emailTitle": "Ilovani ocholmayapsizmi?",
+    "emailIntro": "Ilovaga kira olmasangiz, akkauntingizni o‘chirishni elektron pochta orqali so‘rashingiz mumkin:",
+    "emailSteps": {
+      "e1": "Relatr akkauntingizga bog‘langan elektron pochta manzilidan, quyidagi mavzu bilan bizga yozing.",
+      "e2": "Akkaunt sizniki ekanini tasdiqlashingizni so‘rashimiz mumkin. Keyin uni o‘chirib, elektron pochta orqali tasdiqlaymiz."
+    },
+    "emailSubject": "Relatr akkauntimni o‘chiring",
+    "moreInfo": "Ma’lumotlaringiz bilan qanday ishlashimizni bilish uchun",
+    "privacyLink": "Maxfiylik siyosatini o‘qing."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "text": "Siz izlagan sahifa mavjud emas yoki ko‘chirilgan.",
+    "home": "Bosh sahifaga qaytish"
+  }
+}

@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens. Light by default, dark follows the system setting.
+   ------------------------------------------------------------------ */
+:root {
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --soft: #f5f2ff;
+  --ink: #14112b;
+  --muted: #5e5a78;
+  --line: #e7e2fa;
+  --accent: #5b3ce8;
+  --shadow: 0 1px 2px rgba(20, 17, 43, 0.04), 0 8px 24px -8px rgba(59, 34, 184, 0.14);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0e0b1f;
+    --surface: #171331;
+    --soft: #1b1640;
+    --ink: #f4f2ff;
+    --muted: #b3aed0;
+    --line: #2c2656;
+    --accent: #a99bff;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
+}
+
+@theme {
+  --color-primary: #5b3ce8;
+  --color-primary-light: #8b6cff;
+  --color-deep: #3b22b8;
+  --font-sans:
+    var(--font-inter), var(--font-noto-sc), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-soft: var(--soft);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --shadow-card: var(--shadow);
+}
+
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+/* Chinese reads better with a little more air and no negative tracking. */
+:lang(zh) h1,
+:lang(zh) h2,
+:lang(zh) h3 {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+:lang(zh) body {
+  line-height: 1.8;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: rgba(139, 108, 255, 0.3);
+}
+
+/* ------------------------------------------------------------------
+   Motion: one orchestrated hero entrance, one slow blob drift.
+   ------------------------------------------------------------------ */
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, -3%, 0) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-in {
+    animation: hero-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .hero-in-2 {
+    animation-delay: 0.12s;
+  }
+  .hero-in-3 {
+    animation-delay: 0.24s;
+  }
+  .blob {
+    animation: drift 14s ease-in-out infinite;
+  }
+}
+
+/* Native <details> accordion chevron. */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] > summary .chevron {
+  transform: rotate(180deg);
+}
+.chevron {
+  transition: transform 0.2s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Legal prose (no typography plugin needed)
+   ------------------------------------------------------------------ */
+.legal-prose {
+  font-size: 1.0625rem;
+  max-width: 72ch;
+}
+.legal-prose h2 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  margin: 3rem 0 1rem;
+  scroll-margin-top: 6rem;
+}
+.legal-prose h3 {
+  font-size: 1.2rem;
+  font-weight: 650;
+  margin: 2rem 0 0.75rem;
+  scroll-margin-top: 6rem;
+}
+.legal-prose p {
+  margin: 0 0 1rem;
+}
+.legal-prose ul,
+.legal-prose ol {
+  margin: 0 0 1.25rem;
+  padding-inline-start: 1.5rem;
+}
+.legal-prose ul {
+  list-style: disc;
+}
+.legal-prose ol {
+  list-style: decimal;
+}
+.legal-prose li {
+  margin: 0.4rem 0;
+  padding-inline-start: 0.25rem;
+}
+.legal-prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.legal-prose strong {
+  font-weight: 650;
+}
+.legal-prose blockquote {
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+.legal-prose blockquote p:last-child,
+.legal-prose blockquote ul:last-child {
+  margin-bottom: 0;
+}
+.legal-prose hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2.5rem 0;
+}
+.legal-prose .table-wrap {
+  overflow-x: auto;
+  margin: 0 0 1.5rem;
+}
+.legal-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.legal-prose th,
+.legal-prose td {
+  border: 1px solid var(--line);
+  padding: 0.6rem 0.8rem;
+  text-align: start;
+  vertical-align: top;
+}
+.legal-prose th {
+  background: var(--soft);
+  font-weight: 650;
+}
+
+/* ------------------------------------------------------------------
+   Print: legal pages should print as clean documents.
+   ------------------------------------------------------------------ */
+@media print {
+  :root {
+    --canvas: #fff;
+    --ink: #000;
+    --muted: #333;
+    --accent: #000;
+    --line: #bbb;
+    --soft: #fff;
+  }
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+  .legal-prose {
+    max-width: none;
+    font-size: 11pt;
+  }
+  .legal-prose a::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #333;
+  }
+  .legal-prose a[href^="#"]::after,
+  .legal-prose a[href^="mailto:"]::after {
+    content: "";
+  }
+  .legal-prose h2,
+  .legal-prose h3 {
+    break-after: avoid;
+  }
+  .legal-prose blockquote,
+  .legal-prose table {
+    break-inside: avoid;
+  }
+}
