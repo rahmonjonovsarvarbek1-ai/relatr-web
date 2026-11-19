@@ -18,11 +18,11 @@ export function Footer() {
           <div>
             <Link href="/" className="inline-flex items-center gap-2.5">
               <Image
-                src="/images/logo-mark.svg"
+                src="/images/logo.png"
                 alt=""
                 width={32}
                 height={32}
-                unoptimized
+                className="rounded-lg"
               />
               <span className="text-lg font-bold">{APP_NAME}</span>
             </Link>

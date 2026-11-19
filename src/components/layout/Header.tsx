@@ -19,11 +19,11 @@ export function Header() {
           className="flex items-center gap-2.5 rounded-lg"
         >
           <Image
-            src="/images/logo-mark.svg"
+            src="/images/logo.png"
             alt=""
             width={36}
             height={36}
-            unoptimized
+            className="rounded-lg"
             priority
           />
           <span className="text-xl font-bold tracking-tight">{APP_NAME}</span>

@@ -7,13 +7,13 @@
 // ---------------------------------------------------------------------------
 // PLACEHOLDERS (fill these in)
 // ---------------------------------------------------------------------------
-export const DOMAIN = "[DOMAIN, e.g. relatr.app]";
-export const SUPPORT_EMAIL = "[SUPPORT_EMAIL]";
-export const PRIVACY_EMAIL = "[PRIVACY_EMAIL]";
-export const APP_STORE_URL = "[APP_STORE_URL]";
-export const LEGAL_ENTITY = "[COMPANY LEGAL NAME]";
-export const COMPANY_ADDRESS = "[ADDRESS, Malaysia]";
-export const LEGAL_EFFECTIVE_DATE = "[EFFECTIVE DATE]";
+export const DOMAIN = "relatr"; // haqiqiy domeningizni yozing, https:// siz
+export const SUPPORT_EMAIL = "support.relatr@gmail.com";
+export const PRIVACY_EMAIL = "privacy.relatr@gmail.com";
+export const APP_STORE_URL = "[APP_STORE_URL]"; // hozircha shunday qolsin
+export const LEGAL_ENTITY = "Sarvarbek Rakhmonjonov";
+export const COMPANY_ADDRESS = "Xiamen University Malaysia, Selangor, Malaysia";
+export const LEGAL_EFFECTIVE_DATE = "December 2026";
 
 // ---------------------------------------------------------------------------
 // SITE CONFIG

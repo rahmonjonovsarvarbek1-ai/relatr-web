@@ -23,7 +23,6 @@ import {
   SUPPORT_EMAIL,
   isPlaceholder,
 } from "@/lib/site";
-import { hasPublicFile } from "@/lib/assets";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -47,9 +46,7 @@ export default async function HomePage({ params }: Props) {
   const meta = await getTranslations({ locale, namespace: "meta" });
   const faq = await getTranslations({ locale, namespace: "faq" });
 
-  const logo = hasPublicFile("images/logo.png")
-    ? `${SITE_URL}/images/logo.png`
-    : `${SITE_URL}/images/logo-mark.svg`;
+  const logo = `${SITE_URL}/images/logo.png`;
 
   const organization = {
     "@context": "https://schema.org",
