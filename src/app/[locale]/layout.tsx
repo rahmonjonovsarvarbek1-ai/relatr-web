@@ -7,7 +7,6 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { isLocale, localeConfig, routing } from "@/i18n/routing";
 import { APP_NAME, BRAND_COLOR, PLAUSIBLE_DOMAIN, SITE_URL } from "@/lib/site";
-// @ts-expect-error Next.js handles global CSS side-effect imports.
 import "../globals.css";
 
 // Inter covers Latin and Cyrillic. Noto Sans SC is used by the browser for Chinese glyphs.
