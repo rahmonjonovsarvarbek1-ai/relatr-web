@@ -1,13 +1,12 @@
 ---
 title: "Terma Perkhidmatan"
 description: "Peraturan menggunakan Relatr, termasuk akaun, penggunaan yang boleh diterima, kandungan anda, peringatan, liabiliti dan undang-undang yang mentadbir."
+lastUpdated: "2026-11-30"
 ---
-
-<!-- Terjemahan versi bahasa Inggeris. Mesti disemak oleh peguam yang berkelayakan sebelum pelancaran. Jika terdapat percanggahan, versi bahasa Inggeris diguna pakai. -->
 
 ## 1. Penerimaan dan kelayakan
 
-Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan {{LEGAL_ENTITY}} ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih {{APP_NAME}} dan laman web di {{DOMAIN}} (bersama-sama, "Perkhidmatan").
+Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan An Independent Student ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih Relatr dan laman web di <relatr.site> (bersama-sama, "Perkhidmatan").
 
 Dengan mencipta akaun atau menggunakan Perkhidmatan, anda bersetuju dengan Terma ini dan Dasar Privasi kami. Jika anda tidak bersetuju, jangan gunakan Perkhidmatan.
 
@@ -20,7 +19,7 @@ Anda bertanggungjawab ke atas akaun anda dan segala yang dilakukan melaluinya. S
 - Berikan maklumat yang tepat dan kemas kininya.
 - Pilih kata laluan yang kukuh dan unik serta rahsiakan butiran log masuk anda.
 - Hidupkan pengesahan dua faktor jika boleh.
-- Beritahu kami segera di {{SUPPORT_EMAIL}} jika anda fikir seseorang menggunakan akaun anda tanpa kebenaran.
+- Beritahu kami segera di <support.relatr@gmail.com> jika anda fikir seseorang menggunakan akaun anda tanpa kebenaran.
 
 Seseorang tidak boleh mencipta akaun untuk mengelak sekatan, penggantungan atau larangan.
 
@@ -38,7 +37,7 @@ Anda bersetuju untuk tidak:
 - Melakukan kejuruteraan balik pada apl, kecuali jika undang-undang membenarkannya.
 - Menggunakan Perkhidmatan untuk melanggar mana-mana undang-undang, atau membantu orang lain berbuat demikian.
 
-Kami boleh menyiasat pelanggaran dan mengalih keluar kandungan atau mengehadkan atau menamatkan akaun yang melanggar peraturan ini. Jika anda melihat tingkah laku atau kandungan yang melanggar Terma ini, laporkan kepada {{SUPPORT_EMAIL}}. Anda juga boleh menyekat pengguna dalam apl.
+Kami boleh menyiasat pelanggaran dan mengalih keluar kandungan atau mengehadkan atau menamatkan akaun yang melanggar peraturan ini. Jika anda melihat tingkah laku atau kandungan yang melanggar Terma ini, laporkan kepada <support.relatr@gmail.com>. Anda juga boleh menyekat pengguna dalam apl.
 
 ## 4. Kandungan anda dan lesen yang kami perlukan
 
@@ -66,7 +65,7 @@ Tarikh dan hari istimewa yang dipaparkan dalam Relatr disediakan untuk kemudahan
 
 ## 8. Perkhidmatan pihak ketiga
 
-Relatr menggunakan perkhidmatan pihak ketiga, termasuk Supabase (pengesahan, pangkalan data dan storan), pemberitahuan tolak Expo, dan Google Sign-In. Terma dan dasar privasi mereka sendiri terpakai pada penggunaan anda terhadapnya. Kami tidak bertanggungjawab ke atas perkhidmatan pihak ketiga yang tidak kami kawal. Pengeluar peranti dan rangkaian mudah alih anda juga mungkin menetapkan peraturan dan caj yang terpakai.
+Relatr menggunakan perkhidmatan pihak ketiga, termasuk Supabase (pengesahan, pangkalan data dan storan), pemberitahuan tolak Expo, Apple Push Notification service, dan Google Sign-In. Terma dan dasar privasi mereka sendiri terpakai pada penggunaan anda terhadapnya. Kami tidak bertanggungjawab ke atas perkhidmatan pihak ketiga yang tidak kami kawal. Pengeluar peranti dan rangkaian mudah alih anda juga mungkin menetapkan peraturan dan caj yang terpakai.
 
 ## 9. Harta intelek
 
@@ -106,7 +105,7 @@ Kami mungkin mengemas kini Terma ini dari semasa ke semasa. Apabila kami membuat
 
 ## 15. Undang-undang yang mentadbir dan penyelesaian pertikaian
 
-Terma ini ditadbir oleh undang-undang Malaysia, tanpa mengambil kira peraturan percanggahan undang-undang. Kami menggalakkan anda menghubungi kami dahulu di {{SUPPORT_EMAIL}} supaya kami dapat cuba menyelesaikan sebarang isu secara tidak rasmi.
+Terma ini ditadbir oleh undang-undang Malaysia, tanpa mengambil kira peraturan percanggahan undang-undang. Kami menggalakkan anda menghubungi kami dahulu di <support.relatr@gmail.com> supaya kami dapat cuba menyelesaikan sebarang isu secara tidak rasmi.
 
 Jika kami tidak dapat menyelesaikan pertikaian secara tidak rasmi, ia akan dikemukakan kepada mahkamah Malaysia, yang akan mempunyai bidang kuasa, kecuali apabila undang-undang mandatori di negara kediaman anda memberi anda hak untuk membawa tuntutan di mahkamah tempatan anda.
 
@@ -121,7 +120,7 @@ Jika anda menggunakan Relatr pada peranti Apple, terma tambahan ini terpakai:
 - Jika pihak ketiga mendakwa bahawa apl melanggar hak harta intelek mereka, kami, bukan Apple, bertanggungjawab untuk menyiasat, membela dan menyelesaikan tuntutan itu.
 - Anda mengesahkan bahawa anda tidak berada di negara yang tertakluk kepada embargo kerajaan A.S. atau disenaraikan sebagai negara penyokong keganasan, dan bahawa anda tidak berada dalam mana-mana senarai pihak yang dilarang atau dihadkan oleh kerajaan A.S.
 - Anda mesti mematuhi terma perjanjian pihak ketiga yang terpakai apabila menggunakan apl, seperti perjanjian perkhidmatan data wayarles anda.
-- Apple dan subsidiarinya ialah benefisiari pihak ketiga bagi Terma ini. Apabila anda menerimanya, Apple akan berhak menguatkuasakannya terhadap anda sebagai benefisiari pihak ketiga.
+- Apple dan subsidiarinya ialah benefisiari pihak ketiga bagi Terma ini. Apabila anda menerimanya, Apple will berhak menguatkuasakannya terhadap anda sebagai benefisiari pihak ketiga.
 
 ## 17. Am
 
@@ -129,8 +128,8 @@ Jika sebahagian daripada Terma ini didapati tidak boleh dikuatkuasakan, bahagian
 
 ## 18. Butiran hubungan
 
-- {{LEGAL_ENTITY}}
-- {{COMPANY_ADDRESS}}
-- Sokongan: {{SUPPORT_EMAIL}}
-- Privasi: {{PRIVACY_EMAIL}}
-- Laman web: {{SITE_URL}}
+- An Independent Student
+- Xiamen University Malaysia
+- Sokongan: <support.relatr@gmail.com>
+- Privasi: <privacy.relatr@gmail.com>
+- Laman web: [https://relatr.site]

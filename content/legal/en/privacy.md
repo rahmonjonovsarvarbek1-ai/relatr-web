@@ -1,12 +1,10 @@
 ---
 title: "Privacy Policy"
 description: "How Relatr collects, uses, shares and protects your personal data, and the choices and rights you have."
+lastUpdated: "2026-11-30"
 ---
 
-<!-- DRAFT: must be reviewed by a qualified lawyer before launch. -->
-<!-- TODO: Replace placeholders in src/lib/site.ts (legal entity, address, emails, effective date). -->
-<!-- TODO: Confirm with your lawyer whether a Data Protection Officer or EU/UK representative is required. -->
-<!-- TODO: Malaysia PDPA 2010 requires the privacy notice to be available in both Malay and English. A Malay version exists (content/legal/ms) but must be checked by a lawyer. -->
+
 
 ## Privacy at a glance
 
@@ -19,19 +17,17 @@ description: "How Relatr collects, uses, shares and protects your personal data,
 
 ## 1. Who we are and how to contact us
 
-{{APP_NAME}} is a mobile app that helps you remember birthdays and important dates of the people you care about. The app and this website are operated by {{LEGAL_ENTITY}} ("we", "us", "our"), located at {{COMPANY_ADDRESS}}.
+Relatr is a mobile app that helps you remember birthdays and important dates of the people you care about. The app and this website are operated by An Independent Student, located at Xiamen University Malaysia.
 
-For any privacy question, or to use your rights, write to us at {{PRIVACY_EMAIL}}. For general help, write to {{SUPPORT_EMAIL}}.
+For any privacy question, or to use your rights, write to us at <privacy.relatr@gmail.com>. For general help, write to <support.relatr@gmail.com>.
 
-This policy explains what personal data we process when you use the {{APP_NAME}} app and the website at {{DOMAIN}}, why we do so, and what choices you have.
+This policy explains what personal data we process when you use the Relatr app and the website at <relatr.site>, why we do so, and what choices you have.
 
 ## 2. What data we collect
 
 ### 2.1 Account data
 
-When you create an account we collect your name, a username and your email address. If you sign in with a password, it is handled by Supabase Auth and is never stored in plain text. If you sign in with Google, we receive basic account details from Google, such as your name and email address, as allowed by the permissions you approve.
-
-<!-- TODO: Confirm exactly which fields Google Sign-In returns in your configuration (name, email, profile photo). -->
+When you create an account we collect your name, a username and your email address. If you sign in with a password, it is handled by Supabase Auth and is never stored in plain text. If you sign in with Google, we receive basic account details from Google: your name, email address, profile photo and a Google account identifier, as allowed by the permissions you approve.
 
 ### 2.2 Profile data
 
@@ -51,9 +47,7 @@ Contact sync and calendar sync are optional. We access your contacts or calendar
 
 ### 2.6 Technical and diagnostic data
 
-We collect basic technical data needed to run and secure the service, such as device type, operating system version, app version, language, and error or crash information. This data is not used to build advertising profiles.
-
-<!-- TODO: Confirm which diagnostic tools the app really uses (for example crash reporting) and list them in section 5. -->
+We collect basic technical data needed to run and secure the service, such as device type, operating system version, app version and language. We do not use third-party analytics or crash-reporting tools in the app. This data is not used to build advertising profiles.
 
 ### 2.7 Security data
 
@@ -61,9 +55,7 @@ If you turn on two-factor authentication with an authenticator app, we store the
 
 ### 2.8 Website
 
-This website does not use cookies or tracking scripts by default. Our hosting provider may process standard server logs, such as IP address and request time, to deliver and protect the site. If we turn on cookieless analytics, it will not use cookies or identify you personally.
-
-<!-- TODO: Name the hosting provider (for example Vercel or Cloudflare) and confirm whether analytics (Plausible) is enabled. -->
+This website does not use cookies or tracking scripts by default. Our hosting provider, Vercel, may process standard server logs, such as IP address and request time, to deliver and protect the site. If we turn on cookieless analytics, it will not use cookies or identify you personally.
 
 ## 3. How we use your data
 
@@ -90,20 +82,17 @@ If the EU or UK General Data Protection Regulation (GDPR) applies to you, we rel
 
 **Malaysia PDPA 2010 notice.** We process personal data in line with the Personal Data Protection Act 2010 of Malaysia. The personal data described in section 2 is collected from you directly when you use the app. We use it for the purposes in section 3. Providing account data is necessary to use Relatr, while contacts, calendar and notifications are optional. You may request access to, or correction of, your personal data using the contact details in section 14. Your data may be disclosed to the service providers described in section 5 and may be transferred outside Malaysia as described in section 11.
 
-<!-- TODO: Lawyer to review the PDPA notice, including class of third parties and any response times (PDPA access requests commonly require a reply within 21 days). -->
-
 ## 5. Who we share data with
 
 We share personal data only with service providers that help us run Relatr, and only as needed:
 
 | Provider | Purpose |
 | --- | --- |
-| Supabase | Authentication, database and file storage |
+| Supabase (hosted in Sydney, Australia) | Authentication, database and file storage |
 | Expo (push notification service) | Delivering push notifications to your device |
+| Apple (Apple Push Notification service) | Delivering push notifications to iPhones |
 | Google (Google Sign-In) | Letting you sign in with your Google account |
-
-<!-- TODO: Expo delivers iOS notifications through Apple Push Notification service (APNs). Confirm whether to list Apple as a recipient here. -->
-<!-- TODO: Confirm the Supabase project region and whether a data processing agreement is in place with each provider. -->
+| Vercel | Hosting of this website |
 
 We also disclose data when the law requires it, to protect rights, safety and security, or in a business transfer such as a merger, with notice to you where required.
 
@@ -113,11 +102,9 @@ We do **not** sell personal data. We do not share personal data for advertising.
 
 - **Private account:** you can make your account private.
 - **Stories:** stories are visible only to contacts you have accepted.
-- **Public profile:** people who are not accepted contacts can see a public profile and nothing more. The public profile never includes your stories or the notes, interests and memories you save about friends.
+- **Public profile:** people who are not accepted contacts can see your profile photo, username and name, and nothing more. The public profile never includes your stories or the notes, interests and memories you save about friends.
 - **Information about friends:** birthdays, interests, memories and notes that you save about a friend are private to your account.
 - **Blocking:** you can block users. Blocking stops that person from interacting with you in Relatr.
-
-<!-- TODO: Confirm exactly which fields appear on the public profile and what a blocked user can and cannot see. -->
 
 ## 7. Contacts and calendar
 
@@ -125,13 +112,9 @@ Contact sync and calendar sync are off until you turn them on and grant permissi
 
 You can turn sync off at any time in Settings → Contact & Calendar Sync. You can also revoke permission in your device settings.
 
-<!-- TODO: Confirm whether synced contact or calendar data is stored on our servers or processed only on the device, and what is deleted when sync is turned off. -->
-
 ## 8. Data retention and deletion
 
-We keep your data while your account is active. If you delete your account (Settings → Delete account), we remove your data from our active systems within 30 days. Encrypted backups are overwritten within 90 days. We may keep limited records longer when the law requires it, to handle legal claims, or for security and abuse prevention, only for as long as necessary.
-
-<!-- TODO: The 30-day and 90-day periods are proposals. Confirm them against your real systems. -->
+We keep your data while your account is active. If you delete your account (Settings → Delete account), we remove your data from our active systems within 30 days. Automatic backups are overwritten within 7 days after that. We may keep limited records longer when the law requires it, to handle legal claims, or for security and abuse prevention, only for as long as necessary.
 
 You can also request deletion by email if you cannot access the app. See the Delete Account page on this website for step-by-step instructions.
 
@@ -147,7 +130,7 @@ Depending on where you live, you may have the right to:
 - Withdraw consent at any time, without affecting earlier processing.
 - Complain to your local data protection authority.
 
-Many of these can be done in the app. For anything else, write to {{PRIVACY_EMAIL}}. We may ask you to verify your identity. We aim to respond within 21 days and, if we need more time, we will tell you why.
+Many of these can be done in the app. For anything else, write to <privacy.relatr@gmail.com>. We may ask you to verify your identity. We aim to respond within 21 days and, if we need more time, we will tell you why.
 
 ## 10. Security
 
@@ -157,13 +140,11 @@ If a data breach affects you, we will notify you and the authorities as required
 
 ## 11. International transfers
 
-Our service providers may process data in countries outside your own, including outside Malaysia. When we transfer personal data internationally, we take steps to protect it as the law requires, such as using providers with appropriate safeguards or standard contractual clauses.
-
-<!-- TODO: Confirm the countries or regions where Supabase, Expo and Google process data, and the transfer mechanism used. -->
+Our main database and file storage are hosted by Supabase in Sydney, Australia. Our other service providers (such as Expo, Google, Apple and Vercel) may process data in other countries, including the United States. When we transfer personal data internationally, we take steps to protect it as the law requires, such as using providers with appropriate safeguards or standard contractual clauses.
 
 ## 12. Children
 
-Relatr is not for children under 13, or under the higher minimum age required in your country (for example, 16 in some countries). We do not knowingly collect personal data from children below that age. If you believe a child has given us personal data, write to {{PRIVACY_EMAIL}} and we will delete it.
+Relatr is not for children under 13, or under the higher minimum age required in your country (for example, 16 in some countries). We do not knowingly collect personal data from children below that age. If you believe a child has given us personal data, write to <privacy.relatr@gmail.com> and we will delete it.
 
 ## 13. Changes to this policy
 
@@ -171,8 +152,8 @@ We may update this policy from time to time. When we make important changes, we 
 
 ## 14. Contact details
 
-- {{LEGAL_ENTITY}}
-- {{COMPANY_ADDRESS}}
-- Privacy questions and requests: {{PRIVACY_EMAIL}}
-- General support: {{SUPPORT_EMAIL}}
-- Website: {{SITE_URL}}
+- An Independent Student
+- Xiamen University Malaysia
+- Privacy questions and requests: <privacy.relatr@gmail.com>
+- General support: <support.relatr@gmail.com>
+- Website: [https://relatr.site]

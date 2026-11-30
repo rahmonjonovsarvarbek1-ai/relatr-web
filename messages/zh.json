@@ -147,7 +147,7 @@
     "title": "Relatr 背后的人",
     "subtitle": "两位来自厦门大学马来西亚分校的学生。",
     "founder": {
-      "role": "创始人",
+      "role": "创始人兼 CTO",
       "bio": "以全栈开发者的身份独立完成了整个产品。他进一步丰富了最初的想法，加入了世界各地的特别日子、联系人与好友，以及后来的动态。"
     },
     "partner": {
@@ -216,7 +216,7 @@
     "storyTitle": "缘起",
     "story": {
       "p1": "Relatr 诞生于 2026 年 9 月的厦门大学马来西亚分校，由两位学生创建。",
-      "p2": "创始人 Sarvarbek Rakhmonjonov 邀请合伙人兼首席执行官 Sardorbek Turdimurodov 一起启动一个项目。",
+      "p2": "创始人兼 CTO Sarvarbek Rakhmonjonov 邀请合伙人兼首席执行官 Sardorbek Turdimurodov 一起启动一个项目。",
       "p3": "Sardorbek 带来了最初的火花：一款保存亲近之人生日的应用。这是一个很小的想法，但目标明确。",
       "p4": "Sarvarbek 以全栈开发者的身份独立完成了整个产品。他进一步丰富了这个想法，加入了世界各地的特别日子、联系人与好友，以及后来的动态。"
     },
@@ -326,3 +326,4 @@
     "home": "返回首页"
   }
 }
+

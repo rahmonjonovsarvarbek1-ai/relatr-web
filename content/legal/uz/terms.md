@@ -1,13 +1,12 @@
 ---
 title: "Foydalanish shartlari"
 description: "Relatrdan foydalanish qoidalari: akkauntlar, maqbul foydalanish, kontentingiz, eslatmalar, javobgarlik va amaldagi qonun."
+lastUpdated: "2026-11-30"
 ---
-
-<!-- Inglizcha versiyaning tarjimasi. Ishga tushirishdan oldin malakali huquqshunos tomonidan tekshirilishi shart. Ziddiyat bo‘lsa, inglizcha versiya ustun. -->
 
 ## 1. Qabul qilish va yosh talabi
 
-Ushbu Foydalanish shartlari ("Shartlar") siz va {{LEGAL_ENTITY}} ("biz", "bizning") o‘rtasidagi kelishuvdir. Ular {{APP_NAME}} mobil ilovasi va {{DOMAIN}} veb-saytidan (birgalikda "Xizmat") foydalanishingizni tartibga soladi.
+Ushbu Foydalanish shartlari ("Shartlar") siz va An Independent Student ("biz", "bizning") o‘rtasidagi kelishuvdir. Ular Relatr mobil ilovasi va <relatr.site> veb-saytidan (birgalikda "Xizmat") foydalanishingizni tartibga soladi.
 
 Akkaunt yaratish yoki Xizmatdan foydalanish orqali siz ushbu Shartlarga va Maxfiylik siyosatimizga rozilik bildirasiz. Rozi bo‘lmasangiz, Xizmatdan foydalanmang.
 
@@ -20,7 +19,7 @@ Akkauntingiz va u orqali bajarilgan hamma narsa uchun siz javobgarsiz. Iltimos:
 - To‘g‘ri ma’lumot kiriting va uni yangilab turing.
 - Kuchli va noyob parol tanlang, kirish ma’lumotlaringizni sir saqlang.
 - Imkon bo‘lsa, ikki bosqichli autentifikatsiyani yoqing.
-- Akkauntingizdan ruxsatsiz foydalanilgan deb o‘ylasangiz, darhol {{SUPPORT_EMAIL}} manziliga xabar bering.
+- Akkauntingizdan ruxsatsiz foydalanilgan deb o‘ylasangiz, darhol <support.relatr@gmail.com> manziliga xabar bering.
 
 Bir kishi blok, to‘xtatib qo‘yish yoki taqiqdan qochish uchun akkauntlar yaratishi mumkin emas.
 
@@ -38,7 +37,7 @@ Siz quyidagilarni qilmaslikka rozilik bildirasiz:
 - Qonun ruxsat bergan hollardan tashqari, ilovani teskari muhandislik qilish.
 - Xizmatdan biron-bir qonunni buzish uchun foydalanish yoki boshqaga bunda yordam berish.
 
-Biz buzilishlarni tekshirishimiz va ushbu qoidalarni buzgan kontentni olib tashlashimiz yoki akkauntlarni cheklashimiz yoki tugatishimiz mumkin. Ushbu Shartlarni buzadigan xatti-harakat yoki kontentni ko‘rsangiz, {{SUPPORT_EMAIL}} manziliga xabar bering. Shuningdek, ilovada foydalanuvchini bloklashingiz mumkin.
+Biz buzilishlarni tekshirishimiz va ushbu qoidalarni buzgan kontentni olib tashlashimiz yoki akkauntlarni cheklashimiz yoki tugatishimiz mumkin. Ushbu Shartlarni buzadigan xatti-harakat yoki kontentni ko‘rsangiz, <support.relatr@gmail.com> manziliga xabar bering. Shuningdek, ilovada foydalanuvchini bloklashingiz mumkin.
 
 ## 4. Kontentingiz va bizga kerak bo‘lgan litsenziya
 
@@ -66,7 +65,7 @@ Relatrda ko‘rsatilgan sanalar va maxsus kunlar qulaylik uchun berilgan va xato
 
 ## 8. Uchinchi tomon xizmatlari
 
-Relatr uchinchi tomon xizmatlaridan, jumladan Supabase (autentifikatsiya, ma’lumotlar bazasi va saqlash), Expo push-bildirishnomalari va Google Sign-In dan foydalanadi. Ulardan foydalanishingizga ularning o‘z shartlari va maxfiylik siyosatlari tatbiq etiladi. Biz nazorat qilmaydigan uchinchi tomon xizmatlari uchun javobgar emasmiz. Qurilma ishlab chiqaruvchisi va mobil operatoringiz ham o‘zining qoidalari va to‘lovlarini belgilashi mumkin.
+Relatr uchinchi tomon xizmatlaridan, jumladan Supabase (autentifikatsiya, ma’lumotlar bazasi va saqlash), Expo push-bildirishnomalari, Apple Push Notification service va Google Sign-In’dan foydalanadi. Ulardan foydalanishingizga ularning o‘z shartlari va maxfiylik siyosatlari tatbiq etiladi. Biz nazorat qilmaydigan uchinchi tomon xizmatlari uchun javobgar emasmiz. Qurilma ishlab chiqaruvchisi va mobil operatoringiz ham o‘zining qoidalari va to‘lovlarini belgilashi mumkin.
 
 ## 9. Intellektual mulk
 
@@ -106,7 +105,7 @@ Ushbu Shartlarni vaqti-vaqti bilan yangilashimiz mumkin. Muhim o‘zgarishlar ki
 
 ## 15. Amaldagi qonun va nizolarni hal qilish
 
-Ushbu Shartlar kolliziya normalaridan qat’i nazar, Malayziya qonunlari bilan tartibga solinadi. Har qanday muammoni norasmiy hal qilishga harakat qilishimiz uchun avval {{SUPPORT_EMAIL}} manziliga murojaat qilishingizni tavsiya qilamiz.
+Ushbu Shartlar kolliziya normalaridan qat’i nazar, Malayziya qonunlari bilan tartibga solinadi. Har qanday muammoni norasmiy hal qilishga harakat qilishimiz uchun avval <support.relatr@gmail.com> manziliga murojaat qilishingizni tavsiya qilamiz.
 
 Nizoni norasmiy hal qila olmasak, u Malayziya sudlariga topshiriladi va ular yurisdiksiyaga ega bo‘ladi, yashash mamlakatingizdagi majburiy qonunlar sizga da’voni mahalliy sudlarda ko‘rish huquqini bergan hollar bundan mustasno.
 
@@ -129,8 +128,8 @@ Ushbu Shartlarning biror qismi ijro etib bo‘lmaydigan deb topilsa, qolgan qism
 
 ## 18. Aloqa ma’lumotlari
 
-- {{LEGAL_ENTITY}}
-- {{COMPANY_ADDRESS}}
-- Yordam: {{SUPPORT_EMAIL}}
-- Maxfiylik: {{PRIVACY_EMAIL}}
-- Veb-sayt: {{SITE_URL}}
+- An Independent Student
+- Xiamen University Malaysia
+- Yordam: <support.relatr@gmail.com>
+- Maxfiylik: <privacy.relatr@gmail.com>
+- Veb-sayt: [https://relatr.site]

@@ -7,7 +7,7 @@
 // ---------------------------------------------------------------------------
 // PLACEHOLDERS (fill these in)
 // ---------------------------------------------------------------------------
-export const DOMAIN = "relatr"; // haqiqiy domeningizni yozing, https:// siz
+export const DOMAIN = "relatr.site"; // haqiqiy domeningizni yozing, https:// siz
 export const SUPPORT_EMAIL = "support.relatr@gmail.com";
 export const PRIVACY_EMAIL = "privacy.relatr@gmail.com";
 export const APP_STORE_URL = "[APP_STORE_URL]"; // hozircha shunday qolsin

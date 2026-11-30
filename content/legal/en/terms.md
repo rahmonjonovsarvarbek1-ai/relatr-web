@@ -1,15 +1,12 @@
 ---
 title: "Terms of Service"
 description: "The rules for using Relatr, including accounts, acceptable use, your content, reminders, liability and governing law."
+lastUpdated: "2026-11-30"
 ---
-
-<!-- DRAFT: must be reviewed by a qualified lawyer before launch. -->
-<!-- TODO: Replace placeholders in src/lib/site.ts (legal entity, address, emails, effective date). -->
-<!-- TODO: Confirm whether the app is free or has paid features. These terms do not describe fees or subscriptions yet. If you add paid features, Apple's rules and consumer law require extra terms. -->
 
 ## 1. Acceptance and eligibility
 
-These Terms of Service ("Terms") are an agreement between you and {{LEGAL_ENTITY}} ("we", "us", "our"). They govern your use of the {{APP_NAME}} mobile app and the website at {{DOMAIN}} (together, the "Service").
+These Terms of Service ("Terms") are an agreement between you and An Independent Student ("we", "us", "our"). They govern your use of the Relatr mobile app and the website at <relatr.site> (together, the "Service").
 
 By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Service.
 
@@ -22,7 +19,7 @@ You are responsible for your account and for everything done through it. Please:
 - Give accurate information and keep it up to date.
 - Choose a strong, unique password and keep your sign-in details private.
 - Turn on two-factor authentication if you can.
-- Tell us right away at {{SUPPORT_EMAIL}} if you think someone used your account without permission.
+- Tell us right away at <support.relatr@gmail.com> if you think someone used your account without permission.
 
 One person may not create accounts to evade a block, a suspension or a ban.
 
@@ -40,7 +37,7 @@ You agree not to:
 - Reverse engineer the app, except where the law allows it.
 - Use the Service to break any law, or help someone else do so.
 
-We may investigate violations and remove content or limit or end accounts that break these rules. If you see behavior or content that breaks these Terms, report it to {{SUPPORT_EMAIL}}. You can also block a user in the app.
+We may investigate violations and remove content or limit or end accounts that break these rules. If you see behavior or content that breaks these Terms, report it to <support.relatr@gmail.com>. You can also block a user in the app.
 
 ## 4. Your content and the licence we need
 
@@ -68,7 +65,7 @@ Dates and special days shown in Relatr are provided for convenience and may cont
 
 ## 8. Third-party services
 
-Relatr uses third-party services, including Supabase (authentication, database and storage), Expo push notifications, and Google Sign-In. Their own terms and privacy policies apply to your use of them. We are not responsible for third-party services we do not control. Your device maker and mobile network may also set rules and charges that apply.
+Relatr uses third-party services, including Supabase (authentication, database and storage), Expo push notifications, Apple Push Notification service, and Google Sign-In. Their own terms and privacy policies apply to your use of them. We are not responsible for third-party services we do not control. Your device maker and mobile network may also set rules and charges that apply.
 
 ## 9. Intellectual property
 
@@ -98,8 +95,6 @@ To the fullest extent the law allows, our total liability for any claim related 
 
 Nothing in these Terms limits liability that cannot be limited by law, including liability for death or personal injury caused by negligence, or for fraud.
 
-<!-- TODO: Lawyer to confirm the liability cap amount and the mandatory consumer law carve-outs for Malaysia and other target markets. -->
-
 ## 13. Indemnity
 
 To the extent the law allows, you agree to defend and hold us harmless from claims, losses and expenses (including reasonable legal fees) that arise from Your Content, your breach of these Terms, or your violation of someone else's rights or of the law.
@@ -110,11 +105,9 @@ We may update these Terms from time to time. When we make important changes, we 
 
 ## 15. Governing law and dispute resolution
 
-These Terms are governed by the laws of Malaysia, without regard to conflict of law rules. We encourage you to contact us first at {{SUPPORT_EMAIL}} so we can try to resolve any issue informally.
+These Terms are governed by the laws of Malaysia, without regard to conflict of law rules. We encourage you to contact us first at <support.relatr@gmail.com> so we can try to resolve any issue informally.
 
 If we cannot resolve a dispute informally, it will be submitted to the courts of Malaysia, which will have jurisdiction, except where mandatory laws in your country of residence give you the right to bring a claim in your local courts.
-
-<!-- TODO: Lawyer to decide whether to add arbitration (for example AIAC) and a specific court location. -->
 
 ## 16. Apple-specific terms
 
@@ -135,8 +128,8 @@ If a part of these Terms is found unenforceable, the rest stays in effect. If we
 
 ## 18. Contact details
 
-- {{LEGAL_ENTITY}}
-- {{COMPANY_ADDRESS}}
-- Support: {{SUPPORT_EMAIL}}
-- Privacy: {{PRIVACY_EMAIL}}
-- Website: {{SITE_URL}}
+- An Independent Student
+- Xiamen University Malaysia
+- Support: <support.relatr@gmail.com>
+- Privacy: <privacy.relatr@gmail.com>
+- Website: [https://relatr.site]

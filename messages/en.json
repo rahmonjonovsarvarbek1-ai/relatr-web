@@ -147,7 +147,7 @@
     "title": "The people behind Relatr",
     "subtitle": "Two students from Xiamen University Malaysia.",
     "founder": {
-      "role": "Founder",
+      "role": "Founder and CTO",
       "bio": "Built the whole product as a full-stack developer. Took the first idea further with world special days, Contacts and Friends, and later Stories."
     },
     "partner": {
@@ -155,6 +155,7 @@
       "bio": "Brought the first spark: an app to save the birthdays of close people."
     }
   },
+
   "faq": {
     "title": "Questions and answers",
     "items": {
@@ -216,7 +217,7 @@
     "storyTitle": "How it began",
     "story": {
       "p1": "Relatr began in September 2026 at Xiamen University Malaysia. It was created by two students.",
-      "p2": "Sarvarbek Rakhmonjonov, the Founder, invited Sardorbek Turdimurodov, the Partner and CEO, to start a project together.",
+      "p2": "Sarvarbek Rakhmonjonov, the Founder and CTO, invited Sardorbek Turdimurodov, the Partner and CEO, to start a project together.",
       "p3": "Sardorbek brought the first spark: an app to save the birthdays of close people. It was a small idea with a clear purpose.",
       "p4": "Sarvarbek built the whole product as a full-stack developer. He expanded the idea with special days from around the world, Contacts and Friends, and later Stories."
     },
