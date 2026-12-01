@@ -1,7 +1,7 @@
 ---
 title: "Dasar Privasi"
 description: "Bagaimana Relatr mengumpul, menggunakan, berkongsi dan melindungi data peribadi anda, serta pilihan dan hak yang anda miliki."
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 
@@ -16,7 +16,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Siapa kami dan cara menghubungi kami
 
-Relatr ialah apl mudah alih yang membantu anda mengingati hari lahir dan tarikh penting insan tersayang. Apl dan laman web ini dikendalikan oleh An Independent Student ("kami"), yang beralamat di Xiamen University Malaysia.
+Relatr ialah apl mudah alih yang membantu anda mengingati hari lahir dan tarikh penting insan tersayang. Apl dan laman web ini dikendalikan oleh {{LEGAL_ENTITY}} ("kami"), yang beralamat di Xiamen University Malaysia.
 
 Untuk sebarang soalan privasi, atau untuk menggunakan hak anda, tulis kepada kami di <privacy.relatr@gmail.com>. Untuk bantuan am, tulis kepada <support.relatr@gmail.com>.
 
@@ -151,7 +151,7 @@ Kami mungkin mengemas kini dasar ini dari semasa ke semasa. Apabila kami membuat
 
 ## 14. Butiran hubungan
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - Soalan dan permintaan privasi: <privacy.relatr@gmail.com>
 - Sokongan am: <support.relatr@gmail.com>

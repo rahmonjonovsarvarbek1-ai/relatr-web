@@ -52,14 +52,14 @@ export function Hero() {
               <PhoneMockup
                 screenshot={shot(side[0])}
                 alt={t("screenAlt2")}
-                className="absolute -start-6 top-10 hidden w-[200px] -rotate-6 opacity-95 sm:block"
+                className="absolute -start-6 top-10 hidden w-[200px] sm:w-[200px] -rotate-6 opacity-95 sm:block"
               />
             )}
             {side[1] && (
               <PhoneMockup
                 screenshot={shot(side[1])}
                 alt={t("screenAlt3")}
-                className="absolute -end-6 top-10 hidden w-[200px] rotate-6 opacity-95 sm:block"
+                className="absolute -end-6 top-10 hidden w-[200px] sm:w-[200px] rotate-6 opacity-95 sm:block"
               />
             )}
             <PhoneMockup

@@ -1,12 +1,12 @@
 ---
 title: "Terma Perkhidmatan"
 description: "Peraturan menggunakan Relatr, termasuk akaun, penggunaan yang boleh diterima, kandungan anda, peringatan, liabiliti dan undang-undang yang mentadbir."
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 ## 1. Penerimaan dan kelayakan
 
-Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan An Independent Student ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih Relatr dan laman web di [relatr.site](https://relatr.site) (bersama-sama, "Perkhidmatan").
+Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan {{LEGAL_ENTITY}} ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih Relatr dan laman web di [relatr.site](https://relatr.site) (bersama-sama, "Perkhidmatan").
 
 Dengan mencipta akaun atau menggunakan Perkhidmatan, anda bersetuju dengan Terma ini dan Dasar Privasi kami. Jika anda tidak bersetuju, jangan gunakan Perkhidmatan.
 
@@ -128,7 +128,7 @@ Jika sebahagian daripada Terma ini didapati tidak boleh dikuatkuasakan, bahagian
 
 ## 18. Butiran hubungan
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - Sokongan: <support.relatr@gmail.com>
 - Privasi: <privacy.relatr@gmail.com>

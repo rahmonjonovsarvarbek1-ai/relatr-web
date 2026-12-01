@@ -1,12 +1,12 @@
 ---
 title: "服务条款"
 description: "使用 Relatr 的规则，包括账号、可接受的使用方式、你的内容、提醒、责任以及适用法律。"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 ## 1. 接受条款与使用资格
 
-本服务条款（“条款”）是你与 An Independent Student（“我们”）之间的协议，适用于你对 Relatr 手机应用和网站 [relatr.site](https://relatr.site)（合称“服务”）的使用。
+本服务条款（“条款”）是你与 {{LEGAL_ENTITY}}（“我们”）之间的协议，适用于你对 Relatr 手机应用和网站 [relatr.site](https://relatr.site)（合称“服务”）的使用。
 
 创建账号或使用服务，即表示你同意本条款和我们的隐私政策。如果你不同意，请勿使用服务。
 
@@ -128,7 +128,7 @@ Relatr 使用第三方服务，包括 Supabase（身份验证、数据库和存�
 
 ## 18. 联系方式
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - 支持：<support.relatr@gmail.com>
 - 隐私：<privacy.relatr@gmail.com>

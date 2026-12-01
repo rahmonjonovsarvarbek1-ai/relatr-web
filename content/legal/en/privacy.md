@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 description: "How Relatr collects, uses, shares and protects your personal data, and the choices and rights you have."
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 
@@ -17,7 +17,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Who we are and how to contact us
 
-Relatr is a mobile app that helps you remember birthdays and important dates of the people you care about. The app and this website are operated by An Independent Student, located at Xiamen University Malaysia.
+Relatr is a mobile app that helps you remember birthdays and important dates of the people you care about. The app and this website are operated by {{LEGAL_ENTITY}}, located at Xiamen University Malaysia.
 
 For any privacy question, or to use your rights, write to us at <privacy.relatr@gmail.com>. For general help, write to <support.relatr@gmail.com>.
 
@@ -152,7 +152,7 @@ We may update this policy from time to time. When we make important changes, we 
 
 ## 14. Contact details
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - Privacy questions and requests: <privacy.relatr@gmail.com>
 - General support: <support.relatr@gmail.com>

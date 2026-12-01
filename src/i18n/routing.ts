@@ -28,6 +28,10 @@ export const routing = defineRouting({
   defaultLocale,
   // Always prefix: /en, /uz, /ru, /ms, /zh. "/" redirects via Accept-Language.
   localePrefix: "always",
+  // No cookies at all (the privacy policy promises this), and no HTTP Link hreflang header
+  // (it conflicted with the <link rel="alternate"> tags rendered in <head>).
+  localeCookie: false,
+  alternateLinks: false,
 });
 
 export function isLocale(value: string | undefined): value is Locale {

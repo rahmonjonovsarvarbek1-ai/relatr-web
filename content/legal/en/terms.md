@@ -1,12 +1,12 @@
 ---
 title: "Terms of Service"
 description: "The rules for using Relatr, including accounts, acceptable use, your content, reminders, liability and governing law."
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 ## 1. Acceptance and eligibility
 
-These Terms of Service ("Terms") are an agreement between you and An Independent Student ("we", "us", "our"). They govern your use of the Relatr mobile app and the website at [relatr.site](https://relatr.site) (together, the "Service").
+These Terms of Service ("Terms") are an agreement between you and {{LEGAL_ENTITY}} ("we", "us", "our"). They govern your use of the Relatr mobile app and the website at [relatr.site](https://relatr.site) (together, the "Service").
 
 By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Service.
 
@@ -128,7 +128,7 @@ If a part of these Terms is found unenforceable, the rest stays in effect. If we
 
 ## 18. Contact details
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - Support: <support.relatr@gmail.com>
 - Privacy: <privacy.relatr@gmail.com>

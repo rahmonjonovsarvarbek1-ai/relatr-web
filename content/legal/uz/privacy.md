@@ -1,7 +1,7 @@
 ---
 title: "Maxfiylik siyosati"
 description: "Relatr shaxsiy ma’lumotlaringizni qanday yig‘adi, ishlatadi, ulashadi va himoya qiladi hamda sizda qanday tanlov va huquqlar borligi haqida."
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 ## Maxfiylik qisqacha
@@ -15,7 +15,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Biz kimmiz va biz bilan qanday bog‘lanish mumkin
 
-Relatr aziz insonlaringizning tug‘ilgan kunlari va muhim sanalarini eslab qolishga yordam beradigan mobil ilova. Ilova va ushbu veb-sayt Xiamen University Malaysia manzilida joylashgan An Independent Student ("biz", "bizning") tomonidan boshqariladi.
+Relatr aziz insonlaringizning tug‘ilgan kunlari va muhim sanalarini eslab qolishga yordam beradigan mobil ilova. Ilova va ushbu veb-sayt Xiamen University Malaysia manzilida joylashgan {{LEGAL_ENTITY}} ("biz", "bizning") tomonidan boshqariladi.
 
 Maxfiylik bo‘yicha har qanday savol uchun yoki huquqlaringizdan foydalanish uchun <privacy.relatr@gmail.com> manziliga yozing. Umumiy yordam uchun <support.relatr@gmail.com> manziliga yozing.
 
@@ -150,7 +150,7 @@ Ushbu siyosatni vaqti-vaqti bilan yangilashimiz mumkin. Muhim o‘zgarishlar kir
 
 ## 14. Aloqa ma’lumotlari
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - Maxfiylik bo‘yicha savol va so‘rovlar: <privacy.relatr@gmail.com>
 - Umumiy yordam: <support.relatr@gmail.com>

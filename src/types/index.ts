@@ -18,6 +18,8 @@ export interface LegalDocument {
   sourceLocale: Locale;
   title: string;
   description: string;
+  /** ISO date (YYYY-MM-DD) from the Markdown frontmatter, if present. */
+  lastUpdated?: string;
   content: string;
   toc: TocItem[];
 }

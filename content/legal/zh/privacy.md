@@ -1,7 +1,7 @@
 ---
 title: "隐私政策"
 description: "Relatr 如何收集、使用、共享和保护你的个人数据，以及你拥有的选择和权利。"
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-01"
 ---
 
 ## 隐私一览
@@ -15,7 +15,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. 我们是谁以及如何联系我们
 
-Relatr 是一款手机应用，帮助你记住所爱之人的生日和重要日期。本应用和本网站由 An Independent Student（“我们”）运营，地址为 Xiamen University Malaysia。
+Relatr 是一款手机应用，帮助你记住所爱之人的生日和重要日期。本应用和本网站由 {{LEGAL_ENTITY}}（“我们”）运营，地址为 Xiamen University Malaysia。
 
 如有任何隐私问题，或想行使你的权利，请发送邮件至 <privacy.relatr@gmail.com>。一般帮助请联系 <support.relatr@gmail.com>。
 
@@ -150,7 +150,7 @@ Relatr 不面向 13 岁以下儿童，或所在国家要求的更高最低年龄
 
 ## 14. 联系方式
 
-- An Independent Student
+- {{LEGAL_ENTITY}}
 - Xiamen University Malaysia
 - 隐私问题与请求：<privacy.relatr@gmail.com>
 - 一般支持：<support.relatr@gmail.com>

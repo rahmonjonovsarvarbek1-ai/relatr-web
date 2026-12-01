@@ -37,6 +37,8 @@ export function buildMetadata({
   noindex,
 }: BuildMetadataInput): Metadata {
   const url = pageUrl(locale, path);
+  // Page titles get the " | Relatr" suffix from the layout template; mirror it for social cards.
+  const socialTitle = title.includes(APP_NAME) ? title : `${title} | ${APP_NAME}`;
   // The OG image is optional until you add public/images/og-image.png (1200x630).
   const images = hasPublicFile("images/og-image.png")
     ? [{ url: "/images/og-image.png", width: 1200, height: 630, alt: APP_NAME }]
@@ -49,7 +51,7 @@ export function buildMetadata({
     openGraph: {
       type: "website",
       siteName: APP_NAME,
-      title,
+      title: socialTitle,
       description,
       url,
       locale: localeConfig[locale].ogLocale,
@@ -60,7 +62,7 @@ export function buildMetadata({
     },
     twitter: {
       card: images ? "summary_large_image" : "summary",
-      title,
+      title: socialTitle,
       description,
       images: images?.map((i) => i.url),
     },

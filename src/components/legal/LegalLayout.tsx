@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Info, Printer } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { LEGAL_EFFECTIVE_DATE } from "@/lib/site";
@@ -15,13 +15,27 @@ interface LegalLayoutProps {
 /** Shared shell for Privacy Policy and Terms: title, date, notice, sticky TOC, prose. */
 export function LegalLayout({ doc, showTranslationNotice }: LegalLayoutProps) {
   const t = useTranslations("common");
+  const locale = useLocale();
+
+  // Prefer the exact date from the Markdown frontmatter; fall back to the site.ts text.
+  let updated = LEGAL_EFFECTIVE_DATE;
+  if (doc.lastUpdated) {
+    try {
+      updated = new Date(`${doc.lastUpdated}T00:00:00Z`).toLocaleDateString(locale, {
+        dateStyle: "long",
+        timeZone: "UTC",
+      });
+    } catch {
+      updated = doc.lastUpdated;
+    }
+  }
 
   return (
     <Container className="py-12 sm:py-16">
       <header className="mb-10 max-w-3xl">
         <h1 className="text-4xl font-bold sm:text-5xl">{doc.title}</h1>
         <p className="text-muted mt-4">
-          {t("lastUpdated")}: <time>{LEGAL_EFFECTIVE_DATE}</time>
+          {t("lastUpdated")}: <time dateTime={doc.lastUpdated}>{updated}</time>
         </p>
         {showTranslationNotice && (
           <p

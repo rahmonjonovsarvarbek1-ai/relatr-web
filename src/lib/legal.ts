@@ -45,6 +45,10 @@ export function getLegalDocument(locale: Locale, slug: LegalSlug): LegalDocument
     sourceLocale: useLocale ? locale : defaultLocale,
     title: String(data.title ?? slug),
     description: String(data.description ?? ""),
+    lastUpdated:
+      typeof data.lastUpdated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(data.lastUpdated)
+        ? data.lastUpdated
+        : undefined,
     content: body,
     toc: extractToc(body),
   };
