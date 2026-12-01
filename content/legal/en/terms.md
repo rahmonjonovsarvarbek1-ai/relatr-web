@@ -6,7 +6,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Acceptance and eligibility
 
-These Terms of Service ("Terms") are an agreement between you and An Independent Student ("we", "us", "our"). They govern your use of the Relatr mobile app and the website at <relatr.site> (together, the "Service").
+These Terms of Service ("Terms") are an agreement between you and An Independent Student ("we", "us", "our"). They govern your use of the Relatr mobile app and the website at [relatr.site](https://relatr.site) (together, the "Service").
 
 By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Service.
 

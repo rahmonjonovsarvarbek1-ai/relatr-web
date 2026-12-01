@@ -20,7 +20,7 @@ Relatr ialah apl mudah alih yang membantu anda mengingati hari lahir dan tarikh 
 
 Untuk sebarang soalan privasi, atau untuk menggunakan hak anda, tulis kepada kami di <privacy.relatr@gmail.com>. Untuk bantuan am, tulis kepada <support.relatr@gmail.com>.
 
-Dasar ini menerangkan data peribadi yang kami proses apabila anda menggunakan apl Relatr dan laman web di <relatr.site>, sebab kami berbuat demikian, dan pilihan yang anda ada.
+Dasar ini menerangkan data peribadi yang kami proses apabila anda menggunakan apl Relatr dan laman web di [relatr.site](https://relatr.site), sebab kami berbuat demikian, dan pilihan yang anda ada.
 
 ## 2. Data yang kami kumpul
 

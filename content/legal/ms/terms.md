@@ -6,7 +6,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Penerimaan dan kelayakan
 
-Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan An Independent Student ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih Relatr dan laman web di <relatr.site> (bersama-sama, "Perkhidmatan").
+Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dengan An Independent Student ("kami"). Ia mengawal penggunaan anda terhadap apl mudah alih Relatr dan laman web di [relatr.site](https://relatr.site) (bersama-sama, "Perkhidmatan").
 
 Dengan mencipta akaun atau menggunakan Perkhidmatan, anda bersetuju dengan Terma ini dan Dasar Privasi kami. Jika anda tidak bersetuju, jangan gunakan Perkhidmatan.
 

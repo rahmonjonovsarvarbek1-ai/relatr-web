@@ -6,7 +6,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. 接受条款与使用资格
 
-本服务条款（“条款”）是你与 An Independent Student（“我们”）之间的协议，适用于你对 Relatr 手机应用和网站 <relatr.site>（合称“服务”）的使用。
+本服务条款（“条款”）是你与 An Independent Student（“我们”）之间的协议，适用于你对 Relatr 手机应用和网站 [relatr.site](https://relatr.site)（合称“服务”）的使用。
 
 创建账号或使用服务，即表示你同意本条款和我们的隐私政策。如果你不同意，请勿使用服务。
 

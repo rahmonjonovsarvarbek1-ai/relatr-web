@@ -19,7 +19,7 @@ Relatr 是一款手机应用，帮助你记住所爱之人的生日和重要日�
 
 如有任何隐私问题，或想行使你的权利，请发送邮件至 <privacy.relatr@gmail.com>。一般帮助请联系 <support.relatr@gmail.com>。
 
-本政策说明当你使用 Relatr 应用和网站 <relatr.site> 时，我们处理哪些个人数据、为什么处理，以及你有哪些选择。
+本政策说明当你使用 Relatr 应用和网站 [relatr.site](https://relatr.site) 时，我们处理哪些个人数据、为什么处理，以及你有哪些选择。
 
 ## 2. 我们收集哪些数据
 

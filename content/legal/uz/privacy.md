@@ -19,7 +19,7 @@ Relatr aziz insonlaringizning tug‘ilgan kunlari va muhim sanalarini eslab qoli
 
 Maxfiylik bo‘yicha har qanday savol uchun yoki huquqlaringizdan foydalanish uchun <privacy.relatr@gmail.com> manziliga yozing. Umumiy yordam uchun <support.relatr@gmail.com> manziliga yozing.
 
-Ushbu siyosat Relatr ilovasi va <relatr.site> veb-saytidan foydalanganingizda qanday shaxsiy ma’lumotlarni qayta ishlashimiz, buni nima uchun qilishimiz va sizda qanday tanlov borligini tushuntiradi.
+Ushbu siyosat Relatr ilovasi va [relatr.site](https://relatr.site) veb-saytidan foydalanganingizda qanday shaxsiy ma’lumotlarni qayta ishlashimiz, buni nima uchun qilishimiz va sizda qanday tanlov borligini tushuntiradi.
 
 ## 2. Qanday ma’lumotlarni yig‘amiz
 

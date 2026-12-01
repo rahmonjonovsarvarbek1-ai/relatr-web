@@ -21,7 +21,7 @@ Relatr is a mobile app that helps you remember birthdays and important dates of 
 
 For any privacy question, or to use your rights, write to us at <privacy.relatr@gmail.com>. For general help, write to <support.relatr@gmail.com>.
 
-This policy explains what personal data we process when you use the Relatr app and the website at <relatr.site>, why we do so, and what choices you have.
+This policy explains what personal data we process when you use the Relatr app and the website at [relatr.site](https://relatr.site), why we do so, and what choices you have.
 
 ## 2. What data we collect
 

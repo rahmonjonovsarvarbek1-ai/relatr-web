@@ -6,7 +6,7 @@ lastUpdated: "2026-11-30"
 
 ## 1. Qabul qilish va yosh talabi
 
-Ushbu Foydalanish shartlari ("Shartlar") siz va An Independent Student ("biz", "bizning") o‘rtasidagi kelishuvdir. Ular Relatr mobil ilovasi va <relatr.site> veb-saytidan (birgalikda "Xizmat") foydalanishingizni tartibga soladi.
+Ushbu Foydalanish shartlari ("Shartlar") siz va An Independent Student ("biz", "bizning") o‘rtasidagi kelishuvdir. Ular Relatr mobil ilovasi va [relatr.site](https://relatr.site) veb-saytidan (birgalikda "Xizmat") foydalanishingizni tartibga soladi.
 
 Akkaunt yaratish yoki Xizmatdan foydalanish orqali siz ushbu Shartlarga va Maxfiylik siyosatimizga rozilik bildirasiz. Rozi bo‘lmasangiz, Xizmatdan foydalanmang.
 
